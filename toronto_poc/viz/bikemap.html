@@ -1,0 +1,175 @@
+<!--
+  Toronto cycling network + cyclist collisions + crash-cost chart.
+  Interactive explorer for the POC. Self-contained except for:
+    - Leaflet (loaded from CDN) and map tiles (CARTO/OSM) -> needs internet
+    - window.BIKE_DATA (the data file; inlined in the Ghost-ready build)
+  All styles/JS scoped under .bkv so they won't touch a blog theme.
+  Data: Toronto Open Data (Cycling Network) + Toronto Police (cyclist collisions).
+-->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="./bikemap_data.js"></script>
+
+<div class="bkv">
+  <div class="bkv-card">
+    <h3 class="bkv-title">Toronto's bike network and 12,714 cyclist collisions</h3>
+    <p class="bkv-sub">Every cycling-network segment and every geocoded cyclist collision (2014&ndash;2025).
+      Drag the slider to watch the network grow and the crashes accumulate; toggle the layers; the crash-cost
+      chart below shows what each severity tier is worth.</p>
+
+    <div class="bkv-controls">
+      <div class="bkv-row">
+        <label class="bkv-lab">Show through year <b data-out="yr">2025</b></label>
+        <input type="range" min="2014" max="2025" step="1" value="2025" data-in="year" class="bkv-range">
+        <button type="button" class="bkv-play" data-act="play">&#9654; Play</button>
+      </div>
+      <div class="bkv-row bkv-toggles">
+        <span class="bkv-grp">Network:
+          <label><input type="checkbox" data-seg="0" checked><i class="bkv-sw" style="background:#16a34a"></i>Protected</label>
+          <label><input type="checkbox" data-seg="1" checked><i class="bkv-sw" style="background:#2563eb"></i>Painted</label>
+          <label><input type="checkbox" data-seg="2" checked><i class="bkv-sw" style="background:#9ca3af"></i>Other</label>
+        </span>
+        <span class="bkv-grp">Collisions:
+          <label><input type="checkbox" data-col="1" checked><i class="bkv-dot" style="background:#e11d48"></i>Injurious / fatal</label>
+          <label><input type="checkbox" data-col="0" checked><i class="bkv-dot" style="background:#6b7280"></i>Property-damage</label>
+        </span>
+      </div>
+    </div>
+
+    <div class="bkv-map" data-el="map"></div>
+    <div class="bkv-count" data-out="count"></div>
+
+    <div class="bkv-chart">
+      <h4 class="bkv-chart-title">What each collision costs (KABCO comprehensive, USD)</h4>
+      <div data-el="bars"></div>
+      <p class="bkv-fine">Linear scale, so a fatal crash ($11.3M) visually dwarfs every other tier (about 950&times; a
+        property-damage-only one). That is exactly why the <em>severity mix</em>, not raw collision counts,
+        drives the dollar figure. Values: FHWA crash-cost guidance, fatal anchored to Blincoe et al.; used in the monetization step.</p>
+    </div>
+  </div>
+</div>
+
+<style>
+.bkv{--bkv-ink:#0f172a;--bkv-muted:#64748b;--bkv-line:#e2e8f0;--bkv-soft:#f8fafc;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--bkv-ink);max-width:760px;margin:2rem auto;line-height:1.5;}
+.bkv *{box-sizing:border-box;}
+.bkv-card{background:#fff;border:1px solid var(--bkv-line);border-radius:16px;padding:1.4rem;
+  box-shadow:0 1px 3px rgba(15,23,42,.06);}
+.bkv-title{margin:0 0 .35rem;font-size:1.2rem;font-weight:700;}
+.bkv-sub{margin:0 0 1rem;font-size:.9rem;color:var(--bkv-muted);}
+.bkv-controls{display:grid;gap:.7rem;margin-bottom:.9rem;}
+.bkv-row{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;}
+.bkv-lab{font-size:.85rem;font-weight:600;white-space:nowrap;}
+.bkv-lab b{color:#2563eb;}
+.bkv-range{flex:1;min-width:160px;accent-color:#2563eb;}
+.bkv-play{appearance:none;border:1px solid var(--bkv-line);background:var(--bkv-soft);border-radius:9px;
+  padding:.4rem .8rem;font-size:.82rem;font-weight:600;cursor:pointer;white-space:nowrap;}
+.bkv-play:hover{border-color:#2563eb;}
+.bkv-toggles{font-size:.8rem;gap:1.2rem;}
+.bkv-grp{display:inline-flex;align-items:center;gap:.7rem;flex-wrap:wrap;color:var(--bkv-muted);font-weight:600;}
+.bkv-grp label{display:inline-flex;align-items:center;gap:.3rem;color:var(--bkv-ink);font-weight:500;cursor:pointer;}
+.bkv-sw{display:inline-block;width:.85rem;height:.3rem;border-radius:2px;}
+.bkv-dot{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;}
+.bkv-map{height:480px;width:100%;border-radius:12px;overflow:hidden;border:1px solid var(--bkv-line);background:#eef2f7;}
+.bkv-map .leaflet-container{height:100%;width:100%;font:inherit;}
+.bkv-count{font-size:.78rem;color:var(--bkv-muted);margin:.5rem 0 0;}
+.bkv-chart{margin-top:1.3rem;border-top:1px solid var(--bkv-line);padding-top:1rem;}
+.bkv-chart-title{margin:0 0 .8rem;font-size:.95rem;font-weight:700;}
+.bkv-barrow{display:flex;align-items:center;gap:.6rem;margin:.32rem 0;font-size:.8rem;}
+.bkv-barname{width:130px;flex:none;color:var(--bkv-ink);font-weight:600;}
+.bkv-bartrack{flex:1;background:var(--bkv-soft);border-radius:6px;height:22px;position:relative;overflow:hidden;}
+.bkv-barfill{display:block;height:100%;border-radius:6px;transition:width .3s;}
+.bkv-barval{width:96px;flex:none;text-align:right;color:var(--bkv-muted);font-variant-numeric:tabular-nums;}
+.bkv-fine{font-size:.74rem;color:var(--bkv-muted);margin:.7rem 0 0;line-height:1.45;}
+@media(max-width:520px){.bkv-map{height:360px;}.bkv-barname{width:92px;}.bkv-barval{width:78px;}}
+</style>
+
+<script>
+(function(){
+  var root=document.querySelector('.bkv'); if(!root||root.dataset.init)return; root.dataset.init="1";
+  var $=function(s){return root.querySelector(s);};
+  var $$=function(s){return Array.prototype.slice.call(root.querySelectorAll(s));};
+  var D=window.BIKE_DATA||{segs:[],cols:[]};
+
+  // ---------- crash-cost chart (no deps) ----------
+  var COSTS=[["Fatal",11300000,"#7f1d1d"],["Serious injury",655000,"#b91c1c"],
+             ["Minor injury",198500,"#ea580c"],["Possible injury",125600,"#f59e0b"],
+             ["Property damage",11900,"#94a3b8"]];
+  (function(){
+    var max=11300000, bars=$('[data-el="bars"]'), h="";
+    COSTS.forEach(function(c){
+      var w=Math.max(0.3,(c[1]/max)*100);                 // linear scale
+      var v=c[1]>=1e6?("$"+(c[1]/1e6).toFixed(1)+"M"):("$"+Math.round(c[1]/1000)+"k");
+      h+='<div class="bkv-barrow"><span class="bkv-barname">'+c[0]+'</span>'+
+         '<span class="bkv-bartrack"><span class="bkv-barfill" style="width:'+w+'%;background:'+c[2]+'"></span></span>'+
+         '<span class="bkv-barval">'+v+'</span></div>';
+    });
+    bars.innerHTML=h;
+  })();
+
+  // ---------- map ----------
+  if(typeof L==="undefined"){ $('[data-el="map"]').innerHTML='<p style="padding:1rem;font-size:.85rem;color:#64748b">Map library failed to load (needs internet).</p>'; return; }
+  var map=L.map($('[data-el="map"]'),{scrollWheelZoom:false,minZoom:10,maxZoom:17}).setView([43.705,-79.38],11);
+  map.on('click',function(){ map.scrollWheelZoom.enable(); });   // click to enable scroll-zoom
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
+    {attribution:'&copy; OpenStreetMap, &copy; CARTO',subdomains:'abcd',maxZoom:19}).addTo(map);
+  var canvas=L.canvas({padding:0.5});
+  var segLayer=L.layerGroup().addTo(map);
+  var colLayer=L.layerGroup().addTo(map);
+  var SEGCOL={0:"#16a34a",1:"#2563eb",2:"#9ca3af"}, SEGNAME={0:"Protected",1:"Painted",2:"Other"};
+  var COLCOL={1:"#e11d48",0:"#6b7280"};
+
+  function segOn(t){return $('[data-seg="'+t+'"]').checked;}
+  function colOn(s){return $('[data-col="'+s+'"]').checked;}
+  function year(){return +$('[data-in="year"]').value;}
+
+  function renderSegs(){
+    segLayer.clearLayers(); var Y=year();
+    D.segs.forEach(function(s){
+      var t=s[0], yr=s[1];
+      if(!segOn(t)) return;
+      if(yr && yr>Y) return;                       // not built yet (unknown year -> always show)
+      L.polyline(s[2],{color:SEGCOL[t],weight:t===2?1.5:3,opacity:t===2?0.5:0.9})
+        .bindPopup(SEGNAME[t]+(yr?(" &middot; installed "+yr):""))
+        .addTo(segLayer);
+    });
+  }
+  function renderCols(){
+    colLayer.clearLayers(); var Y=year(), n=0;
+    D.cols.forEach(function(c){
+      var inj=c[3];
+      if(!colOn(inj)) return;
+      if(c[2]>Y) return;
+      n++;
+      L.circleMarker([c[0],c[1]],{renderer:canvas,radius:inj?2.6:2.2,
+        color:COLCOL[inj],weight:0,fillOpacity:inj?0.55:0.45}).addTo(colLayer);
+    });
+    var km=0; // visible network length (rough, for context)
+    $('[data-out="count"]').textContent=n.toLocaleString()+" collisions shown through "+Y+
+      "  |  red = injurious/fatal, grey = property-damage-only";
+  }
+  function renderAll(){ renderSegs(); renderCols(); }
+
+  // throttle heavy re-render while dragging
+  var raf=null; function schedule(){ if(raf)return; raf=requestAnimationFrame(function(){raf=null;renderAll();}); }
+
+  $('[data-in="year"]').addEventListener('input',function(){ $('[data-out="yr"]').textContent=this.value; schedule(); });
+  $$('[data-seg],[data-col]').forEach(function(el){ el.addEventListener('change',schedule); });
+
+  // play animation: step years
+  var timer=null, btn=$('[data-act="play"]'), R=$('[data-in="year"]');
+  btn.addEventListener('click',function(){
+    if(timer){ clearInterval(timer); timer=null; btn.innerHTML="&#9654; Play"; return; }
+    btn.innerHTML="&#10073;&#10073; Pause";
+    if(+R.value>=+R.max) R.value=R.min;
+    timer=setInterval(function(){
+      if(+R.value>=+R.max){ clearInterval(timer); timer=null; btn.innerHTML="&#9654; Play"; return; }
+      R.value=+R.value+1; $('[data-out="yr"]').textContent=R.value; renderAll();
+    },800);
+  });
+
+  renderAll();
+  setTimeout(function(){ map.invalidateSize(); },200);   // Ghost cards size late
+})();
+</script>

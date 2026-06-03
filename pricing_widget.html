@@ -1,0 +1,212 @@
+<!--
+  Bike-infrastructure premium calculator (illustrative POC widget).
+  Self-contained: paste this whole block into a Ghost "HTML" card.
+  (Scripts run on the PUBLISHED site, not in the editor preview.)
+  All styles/JS are scoped under .bipw so they won't touch your theme.
+  Numbers are illustrative point estimates from the Toronto open-data POC,
+  editable in the "Assumptions" panel. This is NOT an insurance quote.
+-->
+<div class="bipw">
+  <div class="bipw-card">
+    <div class="bipw-head">
+      <h3 class="bipw-title">What does a bike lane take off your premium?</h3>
+      <p class="bipw-sub">An interactive toy from the analysis. It shows the part most people get wrong:
+      the safety credit is mostly <em>already</em> in your postcode. The only thing an explicit
+      infrastructure model adds is <strong>speed</strong>, and you can watch that edge decay below.</p>
+    </div>
+
+    <!-- INPUTS -->
+    <div class="bipw-controls">
+      <div class="bipw-field">
+        <label class="bipw-label">Infrastructure on the street</label>
+        <div class="bipw-seg" data-group="infra">
+          <button type="button" data-v="none">None</button>
+          <button type="button" data-v="painted">Painted lane</button>
+          <button type="button" data-v="protected" class="bipw-on">Protected track</button>
+        </div>
+      </div>
+
+      <div class="bipw-field bipw-years">
+        <label class="bipw-label">Years since it was built
+          <span class="bipw-pill" data-out="years">0</span>
+        </label>
+        <input type="range" min="0" max="6" step="1" value="0" data-in="years" class="bipw-range">
+        <div class="bipw-rangecap"><span>Just opened</span><span>Long-standing</span></div>
+      </div>
+
+      <div class="bipw-field">
+        <label class="bipw-label">Annual bodily-injury premium ($)</label>
+        <input type="number" min="0" step="50" value="1500" data-in="premium" class="bipw-num">
+      </div>
+    </div>
+
+    <!-- OUTPUT -->
+    <div class="bipw-out">
+      <div class="bipw-bignum">
+        <div class="bipw-bignum-lab">Illustrative premium with what an explicit model adds <em>today</em></div>
+        <div class="bipw-bignum-val" data-out="premiumOut">$1,500</div>
+        <div class="bipw-bignum-delta" data-out="deltaOut">&nbsp;</div>
+      </div>
+
+      <div class="bipw-split">
+        <div class="bipw-split-lab">Of the <b data-out="grossPct">0%</b> severity credit this lane earns on cyclist claims:</div>
+        <div class="bipw-bar">
+          <div class="bipw-bar-post" data-out="barPost" style="width:0%"></div>
+          <div class="bipw-bar-add" data-out="barAdd" style="width:0%"></div>
+        </div>
+        <div class="bipw-legend">
+          <span><i class="bipw-sw-post"></i> Already in your postcode <b data-out="postPct">0%</b></span>
+          <span><i class="bipw-sw-add"></i> Added by an explicit model <b data-out="addPct">0%</b></span>
+        </div>
+      </div>
+
+      <p class="bipw-msg" data-out="msg"></p>
+    </div>
+
+    <!-- ASSUMPTIONS -->
+    <details class="bipw-assume">
+      <summary>Assumptions (editable)</summary>
+      <div class="bipw-assume-grid">
+        <label>Protected-track severity relativity (cyclist claims)
+          <input type="number" min="0.5" max="1" step="0.01" value="0.83" data-in="relProt">
+        </label>
+        <label>Painted-lane severity relativity
+          <input type="number" min="0.5" max="1" step="0.01" value="0.88" data-in="relPaint">
+        </label>
+        <label>Cyclist-involved share of BI losses (%)
+          <input type="number" min="0" max="100" step="1" value="8" data-in="share">
+        </label>
+        <label>Years for territory rating to fully catch up
+          <input type="number" min="1" max="10" step="1" value="4" data-in="lagYears">
+        </label>
+      </div>
+      <p class="bipw-fineprint">
+        Severity relativities are point estimates from a Toronto open-data proof-of-concept
+        (protected ~0.83 is the robust headline; painted is noisier). The "already in your
+        postcode" share grows with time because territorial rating absorbs realised loss
+        experience: the cross-sectional infrastructure signal, net of postcode, was ~0 in
+        the data. Illustrative only; not an insurance quote.
+      </p>
+    </details>
+  </div>
+</div>
+
+<style>
+.bipw{--bipw-accent:#2563eb;--bipw-post:#cbd5e1;--bipw-ink:#0f172a;--bipw-muted:#64748b;
+  --bipw-line:#e2e8f0;--bipw-bg:#ffffff;--bipw-soft:#f8fafc;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--bipw-ink);max-width:640px;margin:2rem auto;line-height:1.5;}
+.bipw *{box-sizing:border-box;}
+.bipw-card{background:var(--bipw-bg);border:1px solid var(--bipw-line);border-radius:16px;
+  padding:1.4rem 1.4rem 1rem;box-shadow:0 1px 3px rgba(15,23,42,.06);}
+.bipw-title{margin:0 0 .35rem;font-size:1.2rem;font-weight:700;line-height:1.3;}
+.bipw-sub{margin:0 0 1.1rem;font-size:.9rem;color:var(--bipw-muted);}
+.bipw-sub em{font-style:italic;}
+.bipw-controls{display:grid;gap:1rem;margin-bottom:1.1rem;}
+.bipw-label{display:flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:600;
+  margin-bottom:.45rem;color:var(--bipw-ink);}
+.bipw-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;}
+.bipw-seg button{appearance:none;border:1px solid var(--bipw-line);background:var(--bipw-soft);
+  color:var(--bipw-ink);padding:.55rem .4rem;border-radius:10px;font-size:.85rem;font-weight:600;
+  cursor:pointer;transition:.15s;}
+.bipw-seg button:hover{border-color:var(--bipw-accent);}
+.bipw-seg button.bipw-on{background:var(--bipw-accent);border-color:var(--bipw-accent);color:#fff;}
+.bipw-pill{background:var(--bipw-soft);border:1px solid var(--bipw-line);border-radius:999px;
+  padding:.05rem .5rem;font-size:.75rem;font-weight:700;color:var(--bipw-accent);}
+.bipw-range{width:100%;accent-color:var(--bipw-accent);margin:.1rem 0 .25rem;}
+.bipw-rangecap{display:flex;justify-content:space-between;font-size:.7rem;color:var(--bipw-muted);}
+.bipw-num{width:100%;padding:.55rem .65rem;border:1px solid var(--bipw-line);border-radius:10px;
+  font-size:.95rem;color:var(--bipw-ink);background:var(--bipw-bg);}
+.bipw-years.bipw-dim{opacity:.4;pointer-events:none;}
+.bipw-out{background:var(--bipw-soft);border:1px solid var(--bipw-line);border-radius:12px;
+  padding:1rem 1.1rem;}
+.bipw-bignum-lab{font-size:.78rem;color:var(--bipw-muted);}
+.bipw-bignum-val{font-size:2rem;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:.1rem 0;}
+.bipw-bignum-delta{font-size:.85rem;font-weight:600;color:var(--bipw-accent);min-height:1.1em;}
+.bipw-split{margin:1rem 0 .5rem;}
+.bipw-split-lab{font-size:.82rem;margin-bottom:.4rem;}
+.bipw-bar{display:flex;height:16px;width:100%;background:#eef2f7;border-radius:8px;overflow:hidden;}
+.bipw-bar-post{background:var(--bipw-post);height:100%;transition:width .25s;}
+.bipw-bar-add{background:var(--bipw-accent);height:100%;transition:width .25s;}
+.bipw-legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.5rem;font-size:.78rem;color:var(--bipw-muted);}
+.bipw-legend i{display:inline-block;width:.7rem;height:.7rem;border-radius:3px;margin-right:.3rem;vertical-align:middle;}
+.bipw-sw-post{background:var(--bipw-post);}
+.bipw-sw-add{background:var(--bipw-accent);}
+.bipw-legend b{color:var(--bipw-ink);}
+.bipw-msg{font-size:.85rem;margin:.9rem 0 0;padding-top:.8rem;border-top:1px dashed var(--bipw-line);color:var(--bipw-ink);}
+.bipw-assume{margin-top:.9rem;font-size:.83rem;}
+.bipw-assume summary{cursor:pointer;color:var(--bipw-muted);font-weight:600;}
+.bipw-assume-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:.8rem 0 .4rem;}
+.bipw-assume-grid label{display:flex;flex-direction:column;gap:.3rem;font-size:.76rem;color:var(--bipw-muted);font-weight:600;}
+.bipw-assume-grid input{padding:.4rem .5rem;border:1px solid var(--bipw-line);border-radius:8px;font-size:.85rem;color:var(--bipw-ink);}
+.bipw-fineprint{font-size:.73rem;color:var(--bipw-muted);margin:.5rem 0 0;line-height:1.45;}
+@media(max-width:480px){.bipw-assume-grid{grid-template-columns:1fr;}.bipw-bignum-val{font-size:1.7rem;}}
+</style>
+
+<script>
+(function(){
+  var root=document.currentScript.closest('.bipw')||document.querySelector('.bipw');
+  if(!root||root.dataset.bipwInit)return; root.dataset.bipwInit="1";
+  var $=function(s){return root.querySelector(s);};
+  var $$=function(s){return Array.prototype.slice.call(root.querySelectorAll(s));};
+  var state={infra:"protected"};
+
+  function num(sel){return parseFloat($('[data-in="'+sel+'"]').value)||0;}
+  function money(x){return "$"+Math.round(x).toLocaleString("en-US");}
+  function pct(x){return (x*100).toFixed(x<0.1?1:0)+"%";}
+
+  function compute(){
+    var infra=state.infra;
+    var relProt=num("relProt"), relPaint=num("relPaint");
+    var rel = infra==="protected"?relProt : infra==="painted"?relPaint : 1;
+    var gross = Math.max(0, 1-rel);                 // severity credit on cyclist claims
+    var years = num("years");
+    var lag = Math.max(1, num("lagYears"));
+    var captured = infra==="none"?0:Math.min(0.95, (years/lag)*0.95); // postcode catch-up
+    var addedFrac = 1-captured;                     // share of gross the explicit model still adds
+    var share = num("share")/100;                   // cyclist-involved share of BI losses
+    var premium = num("premium");
+
+    var addCreditOnBI = gross*addedFrac*share;      // incremental credit on the whole BI premium
+    var adjusted = premium*(1-addCreditOnBI);
+    var saving = premium-adjusted;
+
+    // outputs
+    $('[data-out="years"]').textContent=years;
+    $('[data-out="premiumOut"]').textContent=money(adjusted);
+    var d=$('[data-out="deltaOut"]');
+    d.textContent = saving>0.5 ? ("-"+money(saving)+" / yr  ("+(addCreditOnBI*100).toFixed(2)+"% of premium)") : "no incremental adjustment";
+
+    $('[data-out="grossPct"]').textContent=pct(gross);
+    var postShare = gross>0?captured:0, addShare = gross>0?addedFrac:0;
+    $('[data-out="barPost"]').style.width=(postShare*100)+"%";
+    $('[data-out="barAdd"]').style.width=(addShare*100)+"%";
+    $('[data-out="postPct"]').textContent=pct(gross*postShare);
+    $('[data-out="addPct"]').textContent=pct(gross*addShare);
+
+    // message
+    var m;
+    if(infra==="none"){
+      m="No cycling infrastructure here, so no infrastructure adjustment. The premium rests entirely on territory loss experience.";
+    } else if(years===0){
+      m="Brand new. Territory rating hasn't seen the safety gain yet, so an explicit infrastructure model captures almost the whole credit <b>today</b>. Its single biggest advantage is reacting now instead of in "+lag+" years.";
+    } else if(captured>=0.94){
+      m="Long-standing. Your postcode's loss experience has fully absorbed this lane, so an explicit model adds almost nothing: the credit is already in your premium. This is why a standalone bike-lane factor is mostly redundant.";
+    } else {
+      m="Territory rating is catching up: about "+pct(captured)+" of the credit is already priced into your postcode, and an explicit model still adds the remaining "+pct(addedFrac)+" sooner than loss experience would.";
+    }
+    $('[data-out="msg"]').innerHTML=m;
+
+    $('.bipw-years').classList.toggle("bipw-dim", infra==="none");
+  }
+
+  $$('.bipw-seg[data-group="infra"] button').forEach(function(b){
+    b.addEventListener("click",function(){
+      $$('.bipw-seg[data-group="infra"] button').forEach(function(x){x.classList.remove("bipw-on");});
+      b.classList.add("bipw-on"); state.infra=b.dataset.v; compute();
+    });
+  });
+  $$('[data-in]').forEach(function(el){el.addEventListener("input",compute);});
+  compute();
+})();
+</script>

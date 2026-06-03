@@ -1,0 +1,847 @@
+ACCNUM,DATE,LATITUDE,LONGITUDE,ACCLASS,IMPACTYPE,INVTYPE,INJURY,ROAD_CLASS,ACCLOC,DATE_ISO,YEAR,seg_idx,dist_m,seg_INSTALLED,seg_INFRA,seg_STREET
+891027.0,1139634000000,43.752745,-79.32639,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2006-02-11,2006,1092,1589.6,2012,Multi-Use Trail,East Don River Trl
+893580.0,1141016400000,43.770645,-79.18689,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2006-02-27,2006,642,914.8,2007,Signed Route (No Pavement Markings),Galloway Rd
+894195.0,1141189200000,43.688645,-79.35279,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2006-03-01,2006,1086,2.1,2005,Bike Lane,Cosburn Ave
+899910.0,1144296000000,43.658545,-79.38489,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2006-04-06,2006,1010,0.7,2010,Bike Lane,Bay St
+898340.0,1145505600000,43.713045,-79.41179,Fatal,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2006-04-20,2006,285,245.7,2001,Signed Route (No Pavement Markings),Lytton Blvd
+898350.0,1145505600000,43.763445,-79.49099,Fatal,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2006-04-20,2006,1307,256.7,2022,Multi-Use Trail,Keele St
+902863.0,1145937600000,43.657244,-79.447788,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2006-04-25,2006,1337,4.2,2022,Cycle Track,Bloor St W
+939781.0,1146196800000,43.659945,-79.43499,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2006-04-28,2006,1261,0.8,2020,Cycle Track,Bloor St W
+902826.0,1146628800000,43.665445,-79.41139,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2006-05-03,2006,1173,38.8,2016,Cycle Track,Bloor St W
+919534.0,1147838400000,43.768745,-79.35689,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,,2006-05-17,2006,109,30.3,2001,Multi-Use Trail - Entrance,Betty Sutherland Trl
+912231.0,1148443200000,43.661345,-79.38179,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2006-05-24,2006,40,232.2,2001,Cycle Track,Gerrard St E
+917581.0,1148529600000,43.686245,-79.39329,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,Major,Major Arterial,At Intersection,2006-05-25,2006,1229,1.5,2021,Cycle Track,Yonge St
+905457.0,1148616000000,43.676745,-79.41579,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2006-05-26,2006,1048,1.6,2001,Bike Lane,Davenport Rd
+911791.0,1149566400000,43.673345,-79.38809,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2006-06-06,2006,1229,2.9,2021,Cycle Track,Yonge St
+926382.0,1149912000000,43.670043,-79.428989,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2006-06-10,2006,789,200.9,2013,Bike Lane,Shaw St
+911355.0,1150516800000,43.656645,-79.36629,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2006-06-17,2006,1172,1.9,2003,Cycle Track,Shuter St
+911839.0,1150603200000,43.685645,-79.31279,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2006-06-18,2006,1179,2.1,2017,Cycle Track,Woodbine Ave
+911972.0,1150603200000,43.668845,-79.39369,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2006-06-18,2006,1216,3.2,2020,Cycle Track,Bloor St W
+911524.0,1150603200000,43.709345,-79.29289,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2006-06-18,2006,1166,337.1,2008,Bike Lane,Dawes Rd
+918059.0,1150862400000,43.685645,-79.31279,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,Major,Major Arterial,At Intersection,2006-06-21,2006,1179,2.1,2017,Cycle Track,Woodbine Ave
+916584.0,1150862400000,43.646545,-79.38299,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2006-06-21,2006,1418,89.1,2024,Cycle Track,University Ave
+913254.0,1151121600000,43.639945,-79.43989,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2006-06-24,2006,1021,0.1,2018,Sharrows - Arterial - Connector,Queen St W
+913288.0,1151208000000,43.686645,-79.34779,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2006-06-25,2006,1086,319.0,2005,Bike Lane,Cosburn Ave
+911336.0,1151467200000,43.744045,-79.28349,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2006-06-28,2006,443,579.5,2001,Multi-Use Trail,Gatineau Hydro Corridor Trl
+911521.0,1151553600000,43.683745,-79.48249,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,,2006-06-29,2006,1396,497.7,2023,Multi-Use Trail - Boulevard,Eglinton Ave W Trail
+917568.0,1152590400000,43.686245,-79.43189,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,,2006-07-11,2006,1236,186.4,2021,Bike Lane - Contraflow,Winona Dr
+917847.0,1152763200000,43.663145,-79.39269,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2006-07-13,2006,476,0.6,2008,Cycle Track,Wellesley St W
+918102.0,1152849600000,43.649645,-79.43139,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,At Intersection,2006-07-14,2006,1364,121.0,2023,Sharrows,Gladstone Ave
+915101.0,1153713600000,43.631745,-79.43259,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,,2006-07-24,2006,983,40.0,2009,Multi-Use Trail,Martin Goodman / Waterfront Trl
+919835.0,1154059200000,43.602045,-79.51169,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Collector,,2006-07-28,2006,1076,4.7,2004,Cycle Track,Birmingham St
+920315.0,1154318400000,43.648645,-79.38029,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,,2006-07-31,2006,1114,144.1,2015,Cycle Track,Adelaide St W
+920756.0,1154404800000,43.730645,-79.57539,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At Intersection,2006-08-01,2006,1294,281.1,2022,Sharrows,Brookmere Rd
+921174.0,1155182400000,43.808945,-79.35899,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2006-08-10,2006,275,330.6,2001,Multi-Use Trail - Entrance,Duncan Creek Trl
+921181.0,1155182400000,43.731545,-79.22519,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2006-08-10,2006,665,64.3,2007,Sharrows - Wayfinding,Ravine Dr
+923965.0,1155355200000,43.639045,-79.34669,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Collector,,2006-08-12,2006,1399,3.0,2023,Multi-Use Trail,Unwin Ave
+927677.0,1155355200000,43.665045,-79.411586,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2006-08-12,2006,1173,0.4,2016,Cycle Track,Bloor St W
+921668.0,1155614400000,43.654545,-79.36949,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2006-08-15,2006,469,1.9,2001,Cycle Track,Sherbourne St
+922743.0,1155873600000,43.667345,-79.40069,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2006-08-18,2006,1265,0.5,2016,Cycle Track,Bloor St W
+932873.0,1156046400000,43.655345,-79.41299,Non-Fatal Injury,Cyclist Collisions,Passenger,Major,Major Arterial,At Intersection,2006-08-20,2006,1009,4.5,2010,Sharrows - Arterial,College St
+925966.0,1156996800000,43.663845,-79.38419,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2006-08-31,2006,476,123.2,2008,Cycle Track,Wellesley St W
+925963.0,1156996800000,43.761645,-79.34459,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At Intersection,2006-08-31,2006,354,441.1,2001,Multi-Use Trail,Betty Sutherland Trl
+923394.0,1157947200000,43.715945,-79.35349,Fatal,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2006-09-11,2006,1262,4.0,2021,Bike Lane,Eglinton Ave E
+929168.0,1158465600000,43.669645,-79.30149,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,,2006-09-17,2006,591,296.4,2005,Signed Route (No Pavement Markings),Lee Ave
+929484.0,1158638400000,43.676845,-79.41039,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2006-09-19,2006,1048,0.6,2001,Bike Lane,Davenport Rd
+929816.0,1158897600000,43.676145,-79.35889,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2006-09-22,2006,501,5.8,2001,Cycle Track,Danforth Ave
+931773.0,1160020800000,43.660545,-79.34249,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Minor Arterial,At Intersection,2006-10-05,2006,542,0.6,2006,Signed Route (No Pavement Markings),Logan Ave
+933527.0,1160107200000,43.686545,-79.441592,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2006-10-06,2006,929,3.4,2008,Bike Lane,Rogers Rd
+932028.0,1160366400000,43.661945,-79.36699,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2006-10-09,2006,393,1.9,2001,Bike Lane,Gerrard St E
+932044.0,1160452800000,43.747145,-79.24459,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2006-10-10,2006,211,128.2,2001,Multi-Use Trail,Knob Hill Park Trl
+935297.0,1160712000000,43.650445,-79.37849,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2006-10-13,2006,1114,3.9,2015,Cycle Track,Adelaide St W
+939973.0,1160798400000,43.657045,-79.42379,Non-Fatal Injury,Rear End,Moped Driver,Major,Minor Arterial,,2006-10-14,2006,1286,6.9,2020,Sharrows - Arterial - Connector,Ossington Ave
+932486.0,1160884800000,43.746645,-79.56669,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,,2006-10-15,2006,74,26.2,2001,Multi-Use Trail,Humber River Recreational Trl
+937955.0,1162616400000,43.757045,-79.31019,Non-Fatal Injury,Sideswipe,Driver,,Minor Arterial,,2006-11-04,2006,1092,2563.6,2012,Multi-Use Trail,East Don River Trl
+942296.0,1164690000000,43.653345,-79.37519,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2006-11-28,2006,1175,87.5,2015,Cycle Track,Richmond St E
+943330.0,1165467600000,43.648845,-79.37939,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2006-12-07,2006,1114,144.4,2015,Cycle Track,Adelaide St W
+945676.0,1166590800000,43.662745,-79.44239,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,At Intersection,2006-12-20,2006,1515,2.4,2025,Bike Lane - Contraflow,Emerson Ave
+976566.0,1171256400000,43.783445,-79.26639,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2007-02-12,2007,989,337.0,2001,Multi-Use Trail - Boulevard,Brimley Rd
+956145.0,1172638800000,43.668345,-79.59099,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2007-02-28,2007,968,357.6,2017,Multi-Use Trail - Boulevard,Eglinton Ave West Trl
+990835.0,1172638800000,43.669045,-79.59139,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2007-02-28,2007,968,437.5,2017,Multi-Use Trail - Boulevard,Eglinton Ave West Trl
+962572.0,1173758400000,43.736545,-79.21949,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2007-03-13,2007,891,507.5,2007,Sharrows - Wayfinding,Hill Cres
+962717.0,1173844800000,43.647945,-79.38639,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2007-03-14,2007,1141,3.8,2014,Cycle Track - Contraflow,Simcoe St
+964870.0,1174968000000,43.661445,-79.40069,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,,2007-03-27,2007,474,203.5,2001,Cycle Track,Harbord St
+966448.0,1175745600000,43.646345,-79.38409,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2007-04-05,2007,1418,1.0,2024,Cycle Track,University Ave
+969841.0,1177128000000,43.667145,-79.40149,Non-Fatal Injury,Turning Movement,Driver,,Major Arterial,At Intersection,2007-04-21,2007,1265,3.1,2016,Cycle Track,Bloor St W
+977666.0,1180843200000,43.814545,-79.29219,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2007-06-03,2007,466,211.5,2001,Multi-Use Trail,Finch Corridor Trl
+974080.0,1181275200000,43.760445,-79.38659,Fatal,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2007-06-08,2007,1481,687.5,2024,Cycle Track,Sheppard Ave E
+980093.0,1181793600000,43.674745,-79.45739,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2007-06-14,2007,1513,217.1,2025,Bike Lane - Contraflow,Silverthorn Ave
+980579.0,1182398400000,43.696145,-79.39619,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,Major,Major Arterial,At Intersection,2007-06-21,2007,1229,1.1,2021,Cycle Track,Yonge St
+981582.0,1182830400000,43.750745,-79.38469,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2007-06-26,2007,137,270.7,2001,Multi-Use Trail,Irving Paisley Park Trl
+981935.0,1183176000000,43.674945,-79.39569,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2007-06-30,2007,311,4.9,2001,Cycle Track,Davenport Rd
+986987.0,1183176000000,43.666045,-79.31799,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2007-06-30,2007,1245,277.1,2021,Bike Lane - Contraflow,Woodfield Rd
+977612.0,1183348800000,43.700144,-79.516193,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Major Arterial,At Intersection,2007-07-02,2007,441,311.2,2001,Multi-Use Trail,Humber River Recreational Trl
+984365.0,1184472000000,43.650245,-79.44099,Non-Fatal Injury,SMV Other,Moped Driver,Major,Minor Arterial,At Intersection,2007-07-15,2007,744,3.7,2014,Bike Lane,Dundas St W
+992122.0,1184990400000,43.664245,-79.32569,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2007-07-21,2007,1128,23.5,2007,Bike Lane - Contraflow,Knox Ave
+985971.0,1185163200000,43.727845,-79.28759,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2007-07-23,2007,1262,0.8,2021,Bike Lane,Eglinton Ave E
+986599.0,1185422400000,43.678945,-79.34479,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2007-07-26,2007,1144,1.9,2020,Cycle Track,Danforth Ave
+982126.0,1185508800000,43.709745,-79.47459,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2007-07-27,2007,1077,1630.2,2004,Multi-Use Trail,Beltline Trl
+983329.0,1186113600000,43.724045,-79.26449,Non-Fatal Injury,Turning Movement,Vehicle Owner,,Major Arterial,At Intersection,2007-08-03,2007,1262,949.5,2021,Bike Lane,Eglinton Ave E
+984087.0,1186632000000,43.639945,-79.38019,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,Major,Minor Arterial,At Intersection,2007-08-09,2007,896,6.0,2015,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+984399.0,1186718400000,43.634445,-79.40869,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2007-08-10,2007,473,2.4,2001,Bike Lane,Remembrance Dr
+986004.0,1187236800000,43.797045,-79.14919,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2007-08-16,2007,902,1.8,2007,Bike Lane,Kingston Rd
+991336.0,1187928000000,43.759545,-79.31809,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Local,,2007-08-24,2007,1188,2374.0,2020,Cycle Track,Huntingwood Dr
+990402.0,1188187200000,43.790045,-79.36809,Non-Fatal Injury,Cyclist Collisions,Passenger,,Major Arterial,At Intersection,2007-08-27,2007,1490,502.3,2001,Multi-Use Trail,Willesden Park Trl
+987119.0,1188273600000,43.782145,-79.30349,Fatal,Cyclist Collisions,Vehicle Owner,,Collector,At Intersection,2007-08-28,2007,437,456.7,2001,Multi-Use Trail,West Highland Creek Trl
+987504.0,1188705600000,43.751145,-79.30649,Fatal,Cyclist Collisions,Truck Driver,,Local,,2007-09-02,2007,443,2156.6,2001,Multi-Use Trail,Gatineau Hydro Corridor Trl
+993424.0,1188964800000,43.642545,-79.42719,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2007-09-05,2007,1465,5.1,2024,Bike Lane,Gladstone Ave
+993583.0,1189224000000,43.805445,-79.15969,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,,2007-09-08,2007,1066,2.9,2004,Bike Lane,Sheppard Ave E
+993875.0,1189742400000,43.727945,-79.47849,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2007-09-14,2007,1504,475.3,2018,Bi-Directional Cycle Track,Stanley Greene Blvd
+994188.0,1189828800000,43.716845,-79.25989,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2007-09-15,2007,931,953.8,2001,Multi-Use Trail,Taylor Creek Trl
+995498.0,1190088000000,43.692245,-79.38409,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2007-09-18,2007,1544,151.3,2005,Sharrows - Wayfinding,Moore Ave
+994814.0,1190260800000,43.663645,-79.32859,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,,2007-09-20,2007,1128,219.1,2007,Bike Lane - Contraflow,Knox Ave
+994868.0,1190347200000,43.706945,-79.26809,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2007-09-21,2007,931,863.2,2001,Multi-Use Trail,Taylor Creek Trl
+1000446.0,1190433600000,43.667245,-79.31259,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2007-09-22,2007,364,87.1,2001,Multi-Use Trail,Woodbine Park Trl
+997965.0,1191816000000,43.778445,-79.15779,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2007-10-08,2007,440,293.0,2001,Multi-Use Trail,Highland Creek Trl
+1002191.0,1193976000000,43.776945,-79.25449,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2007-11-02,2007,989,723.4,2001,Multi-Use Trail - Boulevard,Brimley Rd
+1003447.0,1194498000000,43.681745,-79.42569,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2007-11-08,2007,1168,4.6,2007,Bike Lane,Christie St
+1006449.0,1195016400000,43.640945,-79.41719,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2007-11-14,2007,1161,49.2,2020,Bi-Directional Cycle Track,Douro St
+1005733.0,1195275600000,43.648745,-79.37199,Non-Fatal Injury,Pedestrian Collisions,Cyclist,Major,Local,At Intersection,2007-11-17,2007,1519,82.8,2025,Bi-Directional Cycle Track,The Esplanade
+1007074.0,1195621200000,43.643845,-79.40329,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2007-11-21,2007,844,106.9,2016,Sharrows,Adelaide St W
+1025421.0,1201323600000,43.669543,-79.389987,Non-Fatal Injury,Pedestrian Collisions,Cyclist,,Major Arterial,,2008-01-26,2008,1216,6.4,2020,Cycle Track,Bloor St W
+1029220.0,1205899200000,43.645945,-79.40989,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-03-19,2008,1130,76.2,2014,Bike Lane - Contraflow,Richmond St W
+1036978.0,1208750400000,43.649645,-79.49539,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2008-04-21,2008,1374,4.8,2023,Cycle Track,Bloor St W
+1037840.0,1209355200000,43.655545,-79.43049,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Collector,At Intersection,2008-04-28,2008,1304,3.7,2022,Bike Lane - Contraflow,Havelock St
+1039230.0,1210132800000,43.653245,-79.42819,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-05-07,2008,1009,1.9,2010,Sharrows - Arterial,College St
+1042286.0,1210824000000,43.724845,-79.41979,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2008-05-15,2008,641,281.7,2007,Signed Route (No Pavement Markings),Fairlawn Ave
+1039584.0,1211428800000,43.704245,-79.41029,Fatal,Cyclist Collisions,Driver,,Major Arterial,,2008-05-22,2008,1463,1.9,2024,Cycle Track,Eglinton Ave W
+1042268.0,1211601600000,43.673845,-79.42239,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2008-05-24,2008,1168,0.3,2007,Bike Lane,Christie St
+1045776.0,1211688000000,43.618545,-79.48669,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2008-05-25,2008,18,96.3,2001,Bike Lane,Lake Shore Blvd W
+1045778.0,1211774400000,43.648345,-79.38179,Non-Fatal Injury,Cyclist Collisions,Passenger,,Major Arterial,At Intersection,2008-05-26,2008,1114,142.3,2015,Cycle Track,Adelaide St W
+1040428.0,1211947200000,43.648645,-79.36149,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2008-05-28,2008,427,69.7,2001,Multi-Use Trail,Lower Don River Trl
+1049415.0,1213243200000,43.643945,-79.40269,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-06-12,2008,745,109.7,2014,Bi-Directional Cycle Track,Bathurst St
+1046603.0,1213243200000,43.668745,-79.39409,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-06-12,2008,1216,1.5,2020,Cycle Track,Bloor St W
+1047995.0,1213329600000,43.655145,-79.41899,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2008-06-13,2008,1009,1.8,2010,Sharrows - Arterial,College St
+1047021.0,1213416000000,43.655045,-79.43349,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2008-06-14,2008,740,121.1,2014,Multi-Use Trail - Existing Connector,Dufferin Grove Park Trl
+1044518.0,1213502400000,43.653645,-79.45139,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2008-06-15,2008,1170,308.0,2020,Cycle Track,Bloor St W
+1048237.0,1214107200000,43.717045,-79.53729,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2008-06-22,2008,269,160.7,2001,Multi-Use Trail - Boulevard,Humber River Recreational Trl
+1051990.0,1214366400000,43.680745,-79.39909,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-06-25,2008,307,255.5,2001,Bike Lane,Poplar Plains Rd
+1044949.0,1214366400000,43.728245,-79.51259,Non-Fatal Injury,Cyclist Collisions,Passenger,,Local,,2008-06-25,2008,105,208.9,2001,Multi-Use Trail - Entrance,Black Creek Trl
+1049419.0,1214798400000,43.650145,-79.43929,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2008-06-30,2008,743,34.3,2014,Bike Lane - Buffered,Lansdowne Ave
+1050893.0,1215921600000,43.654845,-79.45949,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2008-07-13,2008,1170,1.0,2020,Cycle Track,Bloor St W
+1052983.0,1216353600000,43.671345,-79.34119,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,,2008-07-18,2008,516,238.1,2003,Signed Route (No Pavement Markings),Carlaw Ave
+1054754.0,1217476800000,43.630345,-79.48429,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-07-31,2008,926,4.6,2008,Bike Lane,Stephen Dr
+1051130.0,1217476800000,43.648245,-79.37089,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2008-07-31,2008,1350,4.4,2022,Bi-Directional Cycle Track,The Esplanade
+1056442.0,1217736000000,43.635545,-79.51369,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,,2008-08-03,2008,1065,542.2,2004,Bike Lane,Royal York Rd
+1053740.0,1217995200000,43.774545,-79.43879,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-08-06,2008,727,293.9,2011,Multi-Use Trail - Entrance,Finch Corridor Trl
+1060815.0,1219464000000,43.701845,-79.35819,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-08-23,2008,232,287.4,2001,Bike Lane,Millwood Rd
+1058466.0,1219723200000,43.680145,-79.43299,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2008-08-26,2008,1237,41.7,2021,Sharrows,Winona Dr
+1059535.0,1219982400000,43.657145,-79.47879,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2008-08-29,2008,1023,3.4,2002,Bike Lane,Runnymede Rd
+1056886.0,1220500800000,43.690043,-79.402889,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2008-09-04,2008,495,268.1,2005,Sharrows - Wayfinding,Dunvegan Rd
+1057892.0,1221019200000,43.697345,-79.49899,Fatal,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2008-09-10,2008,1454,484.6,2024,Sharrows,Sam Frustaglio Dr
+1060768.0,1221019200000,43.718745,-79.25129,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2008-09-10,2008,1541,712.1,2018,Sharrows,Kingston Rd
+1062512.0,1221278400000,43.654345,-79.36229,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,,2008-09-13,2008,1111,134.4,2015,Cycle Track,Adelaide St E
+1062269.0,1221710400000,43.657945,-79.39559,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2008-09-18,2008,500,3.2,2001,Bike Lane,Beverley St
+1064595.0,1223179200000,43.728145,-79.57469,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-10-05,2008,1008,1.4,2010,Bike Lane,Westhumber Blvd
+1068411.0,1224129600000,43.774145,-79.41409,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-10-16,2008,1151,778.4,2020,Cycle Track,Willowdale Ave
+1069132.0,1224302400000,43.827245,-79.29169,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2008-10-18,2008,1475,0.9,2024,Cycle Track,Steeles Ave E
+1069547.0,1224648000000,43.694145,-79.32799,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2008-10-22,2008,1089,0.2,2005,Bike Lane,Cosburn Ave
+1069861.0,1226638800000,43.646145,-79.42349,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Collector,,2008-11-14,2008,798,2.7,2015,Sharrows,Argyle St
+1076080.0,1227589200000,43.656645,-79.34669,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2008-11-25,2008,1577,420.8,2001,Multi-Use Trail,Lower Don River Trl
+1075887.0,1228021200000,43.738145,-79.56569,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2008-11-30,2008,498,477.2,2001,Multi-Use Trail,West Humber Trl
+1093260.0,1234069200000,43.665545,-79.48289,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2009-02-08,2009,1023,61.6,2002,Bike Lane,Runnymede Rd
+1097106.0,1236657600000,43.667445,-79.343387,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2009-03-10,2009,1087,150.5,2005,Bike Lane,Logan Ave
+1103828.0,1238212800000,43.651145,-79.44529,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2009-03-28,2009,885,3.4,2014,Sharrows,Sorauren Ave
+1106309.0,1241064000000,43.707945,-79.25189,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2009-04-30,2009,771,705.5,2012,Sharrows - Wayfinding,Romana Dr
+1103248.0,1241668800000,43.676543,-79.320789,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2009-05-07,2009,1244,395.1,2021,Sharrows,Woodfield Rd
+1110667.0,1242964800000,43.659045,-79.48429,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2009-05-22,2009,987,7.7,2009,Bike Lane,Annette St
+1106184.0,1243310400000,43.682745,-79.46329,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2009-05-26,2009,1511,1.7,2025,Bike Lane - Contraflow,Silverthorn Ave
+1154355.0,1243915200000,43.704245,-79.38859,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2009-06-02,2009,1525,730.2,2024,Cycle Track,Eglinton Ave E
+1113770.0,1244260800000,43.670645,-79.31829,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2009-06-06,2009,1058,217.8,2003,Cycle Track,Dundas St E
+1110888.0,1244692800000,43.646545,-79.38299,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2009-06-11,2009,1418,89.1,2024,Cycle Track,University Ave
+1110181.0,1245384000000,43.660645,-79.36649,Non-Fatal Injury,Cyclist Collisions,Passenger,,Minor Arterial,At Intersection,2009-06-19,2009,393,149.7,2001,Bike Lane,Gerrard St E
+1110376.0,1245556800000,43.687745,-79.27089,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2009-06-21,2009,755,1.7,2012,Sharrows - Wayfinding,Warden Ave
+1116367.0,1245556800000,43.679545,-79.34179,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2009-06-21,2009,1144,2.1,2020,Cycle Track,Danforth Ave
+1116707.0,1245729600000,43.651745,-79.40849,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,Major,Major Arterial,,2009-06-23,2009,1346,2.9,2022,Bike Lane - Contraflow,Palmerston Ave
+1119932.0,1246852800000,43.709545,-79.23849,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,,2009-07-06,2009,1054,318.3,2018,Sharrows,Chine Dr
+1113959.0,1247457600000,43.642745,-79.39389,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2009-07-13,2009,855,138.0,2015,Multi-Use Trail - Boulevard,Northern Linear Park Trl
+1120536.0,1247457600000,43.700945,-79.42559,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2009-07-13,2009,598,164.0,2005,Signed Route (No Pavement Markings),Old Forest Hill Rd
+1121120.0,1247803200000,43.663045,-79.40209,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2009-07-17,2009,474,1.2,2001,Cycle Track,Harbord St
+1121287.0,1247889600000,43.661145,-79.35819,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2009-07-18,2009,1115,3.9,2003,Cycle Track,River St
+1121495.0,1248062400000,43.664745,-79.41309,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2009-07-20,2009,1173,1.7,2016,Cycle Track,Bloor St W
+1122468.0,1248753600000,43.686445,-79.54919,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,,2009-07-28,2009,397,950.1,2001,Multi-Use Trail - Boulevard,Eglinton Ave West Trl
+1117715.0,1249531200000,43.784145,-79.28869,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,Major,Major Arterial,,2009-08-06,2009,437,316.4,2001,Multi-Use Trail,West Highland Creek Trl
+1117851.0,1249617600000,43.719245,-79.45589,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2009-08-07,2009,873,733.8,2014,Bike Lane,Ranee Ave
+1118031.0,1249790400000,43.615945,-79.49829,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2009-08-09,2009,1065,2.3,2004,Bike Lane,Royal York Rd
+1124459.0,1249876800000,43.792645,-79.35469,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2009-08-10,2009,541,282.7,2006,Sharrows,Linus Rd
+1118994.0,1250395200000,43.698245,-79.39659,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,Major,Major Arterial,,2009-08-16,2009,1229,3.4,2021,Cycle Track,Yonge St
+1126624.0,1250395200000,43.775445,-79.17509,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2009-08-16,2009,371,468.0,2001,Multi-Use Trail - Entrance,Highland Creek Trl
+1124210.0,1250481600000,43.740345,-79.40589,Non-Fatal Injury,SMV Other,Moped Driver,Major,Major Arterial,At Intersection,2009-08-17,2009,205,71.2,2001,Multi-Use Trail - Connector,York Mills Valley Park Trl
+1122151.0,1251777600000,43.658445,-79.39319,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2009-09-01,2009,390,86.8,2001,Cycle Track,College St
+1122417.0,1251777600000,43.655845,-79.39919,Fatal,Cyclist Collisions,Driver,,Major Arterial,,2009-09-01,2009,390,237.2,2001,Cycle Track,College St
+1128125.0,1251777600000,43.659845,-79.39049,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Major Arterial,At Intersection,2009-09-01,2009,1488,0.1,2020,Cycle Track,University Ave
+1128823.0,1252641600000,43.696345,-79.46869,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2009-09-11,2009,1077,301.6,2004,Multi-Use Trail,Beltline Trl
+1124595.0,1252900800000,43.703945,-79.25279,Non-Fatal Injury,Cyclist Collisions,Driver,Minor,Major Arterial,At Intersection,2009-09-14,2009,769,424.5,2012,Sharrows - Wayfinding,Fishleigh Dr
+1132051.0,1253764800000,43.658745,-79.37809,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2009-09-24,2009,40,128.1,2001,Cycle Track,Gerrard St E
+1131978.0,1253764800000,43.664545,-79.45659,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2009-09-24,2009,1167,2.7,2008,Bike Lane,Dupont St
+1134906.0,1255492800000,43.668845,-79.37949,Non-Fatal Injury,Turning Movement,Moped Driver,Major,Major Arterial,At Intersection,2009-10-14,2009,475,298.7,2001,Cycle Track,Wellesley St E
+1135987.0,1256011200000,43.673045,-79.46499,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2009-10-20,2009,391,308.6,2001,Bike Lane,Davenport Rd
+1139402.0,1257483600000,43.753045,-79.48839,Non-Fatal Injury,Turning Movement,Driver,,Major Arterial,,2009-11-06,2009,1016,385.4,2018,Bike Lane,Dovehouse Ave
+1140607.0,1257483600000,43.662245,-79.38739,Non-Fatal Injury,Sideswipe,Moped Driver,Major,Collector,,2009-11-06,2009,1005,84.7,2010,Sharrows - Arterial - Connector,Bay St
+1140739.0,1257742800000,43.650445,-79.38869,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,Major,Major Arterial,At Intersection,2009-11-09,2009,1177,93.0,2014,Cycle Track,Richmond St W
+1136343.0,1257829200000,43.643545,-79.43919,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Local,,2009-11-10,2009,1448,2.3,2024,Sharrows,MacDonell Ave
+1141576.0,1258520400000,43.658845,-79.39529,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2009-11-18,2009,390,3.5,2001,Cycle Track,College St
+1144668.0,1258779600000,43.710345,-79.25899,Non-Fatal Injury,Rear End,Moped Driver,Major,Collector,,2009-11-21,2009,931,1084.6,2001,Multi-Use Trail,Taylor Creek Trl
+1143058.0,1259211600000,43.767445,-79.27329,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2009-11-26,2009,355,688.3,2001,Multi-Use Trail,Birkdale Ravine Trl
+1146935.0,1259557200000,43.707445,-79.26779,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,,2009-11-30,2009,931,818.5,2001,Multi-Use Trail,Taylor Creek Trl
+1141818.0,1260594000000,43.603845,-79.54619,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,,2009-12-12,2009,279,690.9,2001,Multi-Use Trail - Entrance,Etobicoke Creek Trl
+1142399.0,1260853200000,43.677545,-79.30259,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2009-12-15,2009,1272,174.7,2019,Bike Lane - Contraflow,Corley Ave
+1144508.0,1262062800000,43.685845,-79.33939,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2009-12-29,2009,606,527.2,2005,Signed Route (No Pavement Markings),Strathmore Blvd
+1150406.0,1262840400000,43.749545,-79.24449,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2010-01-07,2010,214,316.8,2001,Multi-Use Trail - Entrance,West Highland Creek Trl
+1157271.0,1265259600000,43.692345,-79.35449,Non-Fatal Injury,Cyclist Collisions,Other,,Minor Arterial,,2010-02-04,2010,1427,8.3,2024,Cycle Track,O'Connor Dr
+1171570.0,1270440000000,43.654945,-79.39879,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-04-05,2010,390,341.3,2001,Cycle Track,College St
+1167297.0,1272081600000,43.650345,-79.44159,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2010-04-24,2010,877,0.7,2006,Bike Lane,Dundas St W
+1175797.0,1272340800000,43.662045,-79.33589,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,,2010-04-27,2010,1568,256.9,2001,Bike Lane,Jones Ave
+1165679.0,1272513600000,43.811645,-79.26919,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-04-29,2010,438,500.2,2001,Multi-Use Trail,East Highland Creek Trl
+1172452.0,1272513600000,43.656545,-79.38799,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2010-04-29,2010,1488,81.5,2020,Cycle Track,University Ave
+1172619.0,1273550400000,43.677845,-79.35459,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Local,,2010-05-11,2010,1144,86.6,2020,Cycle Track,Danforth Ave
+1172629.0,1273723200000,43.666645,-79.40389,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-05-13,2010,1266,1.1,2016,Cycle Track,Bloor St W
+1178114.0,1274155200000,43.672473,-79.395664,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2010-05-18,2010,1419,0.0,2024,Cycle Track,Avenue Rd
+1176088.0,1274328000000,43.703245,-79.38819,Non-Fatal Injury,Turning Movement,Moped Driver,Major,Major Arterial,At Intersection,2010-05-20,2010,792,645.5,2013,Multi-Use Trail,Kay Gardiner Beltline Trl
+1170181.0,1274932800000,43.797045,-79.14409,Non-Fatal Injury,Cyclist Collisions,Other,,Minor Arterial,,2010-05-27,2010,1494,132.6,2025,Cycle Track,Port Union Rd
+1179966.0,1275537600000,43.685345,-79.33049,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,,2010-06-03,2010,1243,168.2,2021,Sharrows,Monarch Park Ave
+1171639.0,1275624000000,43.639745,-79.42359,Non-Fatal Injury,Rear End,Driver,,Major Arterial,At Intersection,2010-06-04,2010,807,244.6,2016,Sharrows,Sudbury St
+1180878.0,1275969600000,43.660145,-79.36299,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2010-06-08,2010,1178,5.8,2020,Cycle Track,Dundas St E
+1173424.0,1276574400000,43.669645,-79.43279,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-06-15,2010,467,285.6,2001,Sharrows,Hallam St
+1181613.0,1276920000000,43.661045,-79.38479,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2010-06-19,2010,1010,89.4,2010,Bike Lane,Bay St
+1176162.0,1276920000000,43.645983,-79.392284,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-06-19,2010,1518,0.7,2025,Cycle Track,Blue Jays Way
+1182360.0,1277179200000,43.676645,-79.44899,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2010-06-22,2010,1050,561.4,2001,Bike Lane,Davenport Rd
+1177549.0,1277438400000,43.794645,-79.41919,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-06-25,2010,247,891.5,2001,Multi-Use Trail - Connector,Newtonbrook Park Trl
+1183570.0,1278302400000,43.696445,-79.31739,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-07-05,2010,1089,0.9,2005,Bike Lane,Cosburn Ave
+1183681.0,1278388800000,43.656445,-79.37709,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-07-06,2010,1059,185.6,2003,Cycle Track,Shuter St
+1179068.0,1278388800000,43.708845,-79.38789,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-07-06,2010,1096,313.9,2006,Signed Route (No Pavement Markings),Broadway Ave
+1176361.0,1278475200000,43.683245,-79.47429,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Collector,,2010-07-07,2010,929,552.9,2008,Bike Lane,Rogers Rd
+1184180.0,1278648000000,43.662745,-79.340793,Non-Fatal Injury,Sideswipe,Passenger,Minor,Minor Arterial,,2010-07-09,2010,542,200.3,2006,Signed Route (No Pavement Markings),Logan Ave
+1177384.0,1279166400000,43.671045,-79.45109,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2010-07-15,2010,391,5.1,2001,Bike Lane,Davenport Rd
+1185727.0,1279598400000,43.636045,-79.40209,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2010-07-20,2010,25,100.3,2001,Multi-Use Trail,Coronation Park Trl
+1185756.0,1279771200000,43.647643,-79.384792,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2010-07-22,2010,1341,0.3,2022,Cycle Track,University Ave
+1186269.0,1280030400000,43.697445,-79.54519,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-07-25,2010,414,283.1,2001,Multi-Use Trail - Existing Connector,Humber Creek Trl
+1186302.0,1280116800000,43.656345,-79.38089,Non-Fatal Injury,Cyclist Collisions,Driver,Major,Major Arterial,,2010-07-26,2010,1010,238.7,2010,Bike Lane,Bay St
+1197349.0,1280376000000,43.650845,-79.38659,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-07-29,2010,1149,2.7,2020,Cycle Track,University Ave
+1188695.0,1281067200000,43.717845,-79.41449,Non-Fatal Injury,SMV Other,Moped Driver,Major,Major Arterial,,2010-08-06,2010,643,118.2,2007,Signed Route (No Pavement Markings),Glengrove Ave W
+1188873.0,1281153600000,43.674045,-79.36779,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,Major,Major Arterial,,2010-08-07,2010,1223,0.5,2001,Cycle Track,Bloor St E
+1188927.0,1281153600000,43.685345,-79.31409,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2010-08-07,2010,1144,6.3,2020,Cycle Track,Danforth Ave
+1192624.0,1283313600000,43.754843,-79.456088,Non-Fatal Injury,SMV Other,Moped Driver,Major,Local,,2010-09-01,2010,1437,140.6,2024,Sharrows,Waterloo Ave
+1193217.0,1283400000000,43.652845,-79.43109,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-09-02,2010,1009,0.0,2010,Sharrows - Arterial,College St
+1194386.0,1284004800000,43.704745,-79.29889,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Collector,At Intersection,2010-09-09,2010,1166,197.5,2008,Bike Lane,Dawes Rd
+1194376.0,1284091200000,43.762645,-79.36199,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,,2010-09-10,2010,354,408.0,2001,Multi-Use Trail,Betty Sutherland Trl
+1191013.0,1285214400000,43.737445,-79.27009,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-09-23,2010,706,352.2,2011,Multi-Use Trail,Gatineau Hydro Corridor Trl
+1198314.0,1285387200000,43.694945,-79.462787,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,At Intersection,2010-09-25,2010,1077,197.7,2004,Multi-Use Trail,Beltline Trl
+1191582.0,1285473600000,43.637945,-79.45899,Fatal,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-09-26,2010,230,2.0,2001,Bike Lane,Colborne Lodge Dr
+1199172.0,1285646400000,43.684345,-79.39259,Non-Fatal Injury,Cyclist Collisions,Other,,Major Arterial,,2010-09-28,2010,1229,3.6,2021,Cycle Track,Yonge St
+1199237.0,1285992000000,43.68035,-79.279674,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,Non Intersection,2010-10-02,2010,752,94.7,2012,Signed Route (No Pavement Markings),Fallingbrook Rd
+1201907.0,1287547200000,43.669645,-79.30189,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2010-10-20,2010,591,327.2,2005,Signed Route (No Pavement Markings),Lee Ave
+1202989.0,1290142800000,43.638445,-79.39219,Fatal,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2010-11-19,2010,729,8.9,2013,Multi-Use Trail - Boulevard,Waterfront Trl
+1204639.0,1291006800000,43.638251,-79.453464,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2010-11-29,2010,449,44.2,2001,Multi-Use Trail,Martin Goodman / Waterfront Trl
+1208896.0,1292907600000,43.676145,-79.35889,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2010-12-21,2010,501,5.8,2001,Cycle Track,Danforth Ave
+1210091.0,1293858000000,43.674845,-79.40709,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2011-01-01,2011,387,292.8,2001,Bike Lane,St George St
+1225017.0,1295586000000,43.655845,-79.38299,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-01-21,2011,851,61.0,2014,Sharrows - Arterial,Bay St
+1225497.0,1296018000000,43.650445,-79.38099,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-01-26,2011,1403,14.7,2023,Bike Lane - Contraflow,Temperance St
+1236286.0,1301457600000,43.653545,-79.42639,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2011-03-30,2011,1009,6.2,2010,Sharrows - Arterial,College St
+1237364.0,1301976000000,43.666245,-79.37829,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2011-04-05,2011,475,4.4,2001,Cycle Track,Wellesley St E
+1228586.0,1303099200000,43.655945,-79.38279,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2011-04-18,2011,1010,79.5,2010,Bike Lane,Bay St
+1228987.0,1303272000000,43.785345,-79.23519,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-04-20,2011,1250,1022.5,2021,Multi-Use Trail - Boulevard,Ellesmere Rd
+1240985.0,1304740800000,43.676245,-79.43309,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Local,At Intersection,2011-05-07,2011,1237,174.1,2021,Sharrows,Winona Dr
+1244722.0,1307246400000,43.636345,-79.40679,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2011-06-05,2011,1024,4.6,2002,Bike Lane,Fort York Blvd
+1237279.0,1307505600000,43.755945,-79.52429,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2011-06-08,2011,1069,392.0,2011,Multi-Use Trail,Finch Corridor Trl
+1246241.0,1307937600000,43.663645,-79.37999,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2011-06-13,2011,475,240.0,2001,Cycle Track,Wellesley St E
+1246857.0,1308110400000,43.665946,-79.450092,Non-Fatal Injury,Sideswipe,Vehicle Owner,,Major Arterial,At Intersection,2011-06-15,2011,1167,3.4,2008,Bike Lane,Dupont St
+1239456.0,1308196800000,43.719245,-79.42979,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2011-06-16,2011,647,597.4,2007,Signed Route (No Pavement Markings),Kirkland Blvd
+1240382.0,1308888000000,43.633945,-79.43479,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,At Intersection,2011-06-24,2011,722,131.3,2009,Multi-Use Trail,Martin Goodman / Waterfront Trl
+1249542.0,1309924800000,43.652145,-79.40479,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2011-07-06,2011,977,186.3,2017,Sharrows,Wales Ave
+1249845.0,1310097600000,43.798345,-79.14709,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2011-07-08,2011,902,2.5,2007,Bike Lane,Kingston Rd
+1250782.0,1310616000000,43.682545,-79.39979,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-07-14,2011,307,196.4,2001,Bike Lane,Poplar Plains Rd
+1250979.0,1310702400000,43.723445,-79.33969,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-07-15,2011,1262,325.3,2021,Bike Lane,Eglinton Ave E
+1250894.0,1310702400000,43.679745,-79.34059,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-07-15,2011,1144,5.3,2020,Cycle Track,Danforth Ave
+1253635.0,1311134400000,43.638845,-79.38659,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,At Intersection,2011-07-20,2011,896,8.9,2015,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+1254931.0,1311825600000,43.770045,-79.17909,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2011-07-28,2011,636,717.3,2007,Sharrows - Wayfinding,Coronation Dr
+1256606.0,1312344000000,43.683345,-79.47149,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,,2011-08-03,2011,929,346.3,2008,Bike Lane,Rogers Rd
+1247894.0,1312430400000,43.758891,-79.334056,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-08-04,2011,354,1337.2,2001,Multi-Use Trail,Betty Sutherland Trl
+1247766.0,1312516800000,43.693845,-79.33849,Fatal,Cyclist Collisions,Vehicle Owner,,Collector,At Intersection,2011-08-05,2011,1086,209.1,2005,Bike Lane,Cosburn Ave
+1257236.0,1312516800000,43.656945,-79.42369,Non-Fatal Injury,Turning Movement,Moped Driver,Major,Minor Arterial,At Intersection,2011-08-05,2011,832,1.4,2015,Sharrows,Dewson St
+1251014.0,1312603200000,43.689845,-79.46859,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,,2011-08-06,2011,1077,567.7,2004,Multi-Use Trail,Beltline Trl
+1258248.0,1312776000000,43.783545,-79.29929,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2011-08-08,2011,437,176.8,2001,Multi-Use Trail,West Highland Creek Trl
+1253834.0,1313467200000,43.641745,-79.39189,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2011-08-16,2011,1143,11.7,2019,Bike Lane,Blue Jays Way
+1259578.0,1313726400000,43.651845,-79.47289,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-08-19,2011,1170,3.2,2020,Cycle Track,Bloor St W
+1263122.0,1314244800000,43.693045,-79.39669,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,,2011-08-25,2011,1229,93.4,2021,Cycle Track,Yonge St
+1255302.0,1314676800000,43.645445,-79.43849,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,,2011-08-30,2011,1447,138.5,2024,Bike Lane - Contraflow,Galley Ave
+1252206.0,1314763200000,43.665345,-79.46459,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,At Intersection,2011-08-31,2011,982,168.2,2009,Bike Lane,Annette St
+1263273.0,1315454400000,43.675045,-79.39479,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2011-09-08,2011,311,5.8,2001,Cycle Track,Davenport Rd
+1253390.0,1315713600000,43.662445,-79.35139,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2011-09-11,2011,1178,0.7,2020,Cycle Track,Dundas St E
+1264906.0,1316145600000,43.827345,-79.26519,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2011-09-16,2011,85,112.8,2001,Multi-Use Trail - Existing Connector,Milliken Park Trl
+1255068.0,1316491200000,43.781045,-79.44479,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2011-09-20,2011,726,355.1,2011,Multi-Use Trail - Entrance,Finch Corridor Trl
+1266347.0,1316577600000,43.649645,-79.43149,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2011-09-21,2011,1364,128.8,2023,Sharrows,Gladstone Ave
+1266558.0,1316750400000,43.662445,-79.40479,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2011-09-23,2011,474,6.2,2001,Cycle Track,Harbord St
+1266612.0,1316836800000,43.602445,-79.51009,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2011-09-24,2011,1076,0.8,2004,Cycle Track,Birmingham St
+1266995.0,1316923200000,43.751045,-79.56039,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2011-09-25,2011,178,645.9,2001,Multi-Use Trail - Entrance,Humber River Recreational Trl
+1267989.0,1317614400000,43.662045,-79.38619,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-10-03,2011,1005,2.5,2010,Sharrows - Arterial - Connector,Bay St
+1270018.0,1318910400000,43.650939,-79.43996,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2011-10-18,2011,808,1.3,2016,Bike Lane,Lansdowne Ave
+1277761.0,1319860800000,43.658245,-79.37789,Non-Fatal Injury,Cyclist Collisions,Other,,Minor Arterial,At Intersection,2011-10-29,2011,40,185.7,2001,Cycle Track,Gerrard St E
+1272062.0,1320033600000,43.667845,-79.37089,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,,2011-10-31,2011,942,5.9,2008,Cycle Track,Wellesley St E
+1273068.0,1320379200000,43.660645,-79.43169,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2011-11-04,2011,1414,2.2,2022,Bi-Directional Cycle Track,Bloor St W
+1263147.0,1320642000000,43.650645,-79.44299,Fatal,Cyclist Collisions,Vehicle Owner,,Minor Arterial,At Intersection,2011-11-07,2011,877,3.5,2006,Bike Lane,Dundas St W
+1275736.0,1322110800000,43.648845,-79.47529,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Collector,,2011-11-24,2011,837,4.8,2006,Sharrows - Wayfinding,Runnymede Rd
+1276528.0,1322197200000,43.651645,-79.37899,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2011-11-25,2011,1176,5.1,2015,Cycle Track,Richmond St W
+1266196.0,1322197200000,43.801445,-79.14229,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2011-11-25,2011,902,223.2,2007,Bike Lane,Kingston Rd
+1275965.0,1322197200000,43.754645,-79.35199,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-11-25,2011,725,7.0,2010,Bike Lane - Buffered,York Mills Rd
+1266407.0,1322370000000,43.757145,-79.19569,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Local,At Intersection,2011-11-27,2011,642,233.9,2007,Signed Route (No Pavement Markings),Galloway Rd
+1279742.0,1323925200000,43.649845,-79.38079,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2011-12-15,2011,1114,5.5,2015,Cycle Track,Adelaide St W
+1280448.0,1324357200000,43.648445,-79.39779,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2011-12-20,2011,1177,83.9,2014,Cycle Track,Richmond St W
+1282186.0,1324962000000,43.677045,-79.44739,Non-Fatal Injury,Cyclist Collisions,Driver,Major,Major Arterial,,2011-12-27,2011,1050,575.6,2001,Bike Lane,Davenport Rd
+1286830.0,1327381200000,43.670045,-79.41319,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,At Intersection,2012-01-24,2012,1312,195.9,2022,Sharrows,Palmerston Ave
+1287004.0,1327554000000,43.675944,-79.359889,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,Non Intersection,2012-01-26,2012,501,7.1,2001,Cycle Track,Danforth Ave
+1288672.0,1328590800000,43.690045,-79.40639,Non-Fatal Injury,Cyclist Collisions,Driver,Major,Collector,At Intersection,2012-02-07,2012,495,2.5,2005,Sharrows - Wayfinding,Dunvegan Rd
+1289419.0,1329195600000,43.643345,-79.40529,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-02-14,2012,1331,4.0,2022,Bike Lane,Tecumseth St
+1290624.0,1330318800000,43.650045,-79.43829,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2012-02-27,2012,743,111.1,2014,Bike Lane - Buffered,Lansdowne Ave
+1292914.0,1331697600000,43.656409,-79.40768,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-03-14,2012,390,6.5,2001,Cycle Track,College St
+1292881.0,1331870400000,43.771545,-79.25129,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-03-16,2012,905,643.8,2007,Bike Lane,Brimorton Dr
+1285114.0,1332216000000,43.646045,-79.39229,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-03-20,2012,846,0.7,2016,Cycle Track,Peter St
+1291846.0,1332907200000,43.649844,-79.418292,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-03-28,2012,1260,0.3,2001,Bike Lane - Contraflow,Shaw St
+1298696.0,1334808000000,43.668945,-79.40479,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2012-04-19,2012,253,1.5,2001,Signed Route (No Pavement Markings),Lowther Ave
+1290286.0,1335067200000,43.731845,-79.30559,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-04-22,2012,795,168.3,2015,Signed Route (No Pavement Markings),Elvaston Dr
+1299771.0,1335153600000,43.681945,-79.39159,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,Major,Major Arterial,At Intersection,2012-04-23,2012,1229,2.2,2021,Cycle Track,Yonge St
+1301011.0,1335844800000,43.713545,-79.30649,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2012-05-01,2012,889,502.5,2015,Signed Route (No Pavement Markings),Bermondsey Rd
+1301166.0,1335931200000,43.646745,-79.39559,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-05-02,2012,1112,1.0,2014,Cycle Track,Adelaide St W
+1301330.0,1336017600000,43.649745,-79.37499,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-05-03,2012,1111,151.3,2015,Cycle Track,Adelaide St E
+1301507.0,1336190400000,43.654945,-79.42029,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-05-05,2012,1259,0.2,2001,Bike Lane - Contraflow,Shaw St
+1302130.0,1336622400000,43.650845,-79.41339,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2012-05-10,2012,1345,409.3,2022,Bike Lane - Contraflow,Palmerston Ave
+1302089.0,1336622400000,43.647245,-79.39279,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-05-10,2012,846,0.1,2016,Cycle Track,Peter St
+1294470.0,1337054400000,43.667645,-79.54669,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-05-15,2012,551,522.4,2006,Signed Route (No Pavement Markings),The Kingsway
+1294902.0,1337400000000,43.749445,-79.55449,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-05-19,2012,174,503.0,2001,Multi-Use Trail - Entrance,Humber River Recreational Trl
+1303942.0,1337572800000,43.680945,-79.44479,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Local,,2012-05-21,2012,929,520.3,2008,Bike Lane,Rogers Rd
+1304934.0,1337832000000,43.670245,-79.36169,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2012-05-24,2012,368,6.8,2001,Multi-Use Trail - Boulevard,Rosedale Valley Trl
+1304471.0,1337832000000,43.703045,-79.52539,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2012-05-24,2012,166,94.4,2001,Multi-Use Trail - Entrance,Humber River Recreational Trl
+1304939.0,1338350400000,43.651345,-79.41089,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-05-30,2012,1345,200.7,2022,Bike Lane - Contraflow,Palmerston Ave
+1305291.0,1338609600000,43.726645,-79.35879,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,,2012-06-02,2012,416,201.6,2001,Park Road,Sunnybrook Park Trl
+1305187.0,1338696000000,43.657145,-79.40519,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-06-03,2012,1155,5.5,2020,Bike Lane - Contraflow,Borden St
+1305388.0,1338782400000,43.646945,-79.41709,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2012-06-04,2012,1180,0.9,2019,Sharrows,Lobb Ave
+1305265.0,1338782400000,43.699445,-79.32139,Non-Fatal Injury,Other,Moped Driver,Major,Major Arterial,,2012-06-04,2012,1179,193.1,2017,Cycle Track,Woodbine Ave
+1305359.0,1338868800000,43.659845,-79.43539,Non-Fatal Injury,Cyclist Collisions,Passenger,,Major Arterial,,2012-06-05,2012,1261,0.4,2020,Cycle Track,Bloor St W
+1305406.0,1338868800000,43.649279,-79.393665,Non-Fatal Injury,Pedestrian Collisions,Vehicle Owner,,Major Arterial,Intersection Related,2012-06-05,2012,846,1.9,2016,Cycle Track,Peter St
+1305650.0,1339041600000,43.661045,-79.45059,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At Intersection,2012-06-07,2012,961,201.8,2009,Multi-Use Trail,West Toronto Rail Path Trl
+1305919.0,1339300800000,43.664545,-79.41379,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-06-10,2012,1173,3.6,2016,Cycle Track,Bloor St W
+1299440.0,1339560000000,43.663645,-79.35929,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2012-06-13,2012,1115,5.5,2003,Cycle Track,River St
+1306296.0,1339560000000,43.666145,-79.35289,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2012-06-13,2012,432,161.1,2001,Multi-Use Trail,Riverdale Park East Trl
+1306744.0,1340251200000,43.779745,-79.30349,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-06-21,2012,437,684.9,2001,Multi-Use Trail,West Highland Creek Trl
+1300673.0,1340596800000,43.654746,-79.565189,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2012-06-25,2012,1159,82.1,2001,Bike Lane,Rathburn Rd
+1307372.0,1340683200000,43.656945,-79.40519,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-06-26,2012,390,2.0,2001,Cycle Track,College St
+1302395.0,1340769600000,43.734576,-79.447261,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-06-27,2012,1214,68.6,2020,Sharrows,Faywood Blvd
+1301986.0,1340856000000,43.656345,-79.38899,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-06-28,2012,1488,1.8,2020,Cycle Track,University Ave
+1308128.0,1341547200000,43.821345,-79.31689,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-07-06,2012,365,478.6,2001,Multi-Use Trail,Ww W Elmfield S Canongate
+1308147.0,1341547200000,43.661545,-79.40979,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-07-06,2012,474,3.4,2001,Cycle Track,Harbord St
+1308396.0,1341892800000,43.654645,-79.38579,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Collector,,2012-07-10,2012,1149,187.7,2020,Cycle Track,University Ave
+1311042.0,1342152000000,43.737245,-79.56529,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-07-13,2012,498,422.1,2001,Multi-Use Trail,West Humber Trl
+1314053.0,1342584000000,43.780345,-79.30099,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-07-18,2012,437,547.4,2001,Multi-Use Trail,West Highland Creek Trl
+1311577.0,1343016000000,43.663045,-79.38379,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Major Arterial,At Intersection,2012-07-23,2012,475,217.1,2001,Cycle Track,Wellesley St E
+1307650.0,1343361600000,43.767646,-79.189586,Fatal,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-07-27,2012,642,575.5,2007,Signed Route (No Pavement Markings),Galloway Rd
+1313657.0,1343880000000,43.645445,-79.39499,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-08-02,2012,1112,150.3,2014,Cycle Track,Adelaide St W
+1315507.0,1344398400000,43.694045,-79.36629,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-08-08,2012,658,2.1,2007,Signed Route (No Pavement Markings),Nesbitt Dr
+1311734.0,1344830400000,43.671145,-79.38239,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-08-13,2012,1181,7.7,2020,Cycle Track,Bloor St E
+1316502.0,1344916800000,43.645445,-79.44869,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,,2012-08-14,2012,1136,103.0,2014,Bike Lane - Contraflow,Fermanagh Ave
+1319338.0,1346299200000,43.652145,-79.44809,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2012-08-30,2012,961,210.4,2009,Multi-Use Trail,West Toronto Rail Path Trl
+1319584.0,1346558400000,43.656649,-79.406482,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-09-02,2012,390,6.6,2001,Cycle Track,College St
+1319643.0,1346558400000,43.688145,-79.49259,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2012-09-02,2012,1408,98.8,2024,Signed Route (No Pavement Markings),Pearen St
+1320057.0,1346904000000,43.724045,-79.26449,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-09-06,2012,1262,949.5,2021,Bike Lane,Eglinton Ave E
+1316027.0,1346904000000,43.649345,-79.37669,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-09-06,2012,1111,153.0,2015,Cycle Track,Adelaide St E
+1321287.0,1347768000000,43.674545,-79.43259,Non-Fatal Injury,Cyclist Collisions,Moped Driver,Major,Minor Arterial,At Intersection,2012-09-16,2012,1049,0.2,2001,Bike Lane,Davenport Rd
+1321368.0,1347854400000,43.645945,-79.37909,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-09-17,2012,1222,2.0,2021,Bike Lane,Bay St
+1323889.0,1348545600000,43.648245,-79.38179,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2012-09-25,2012,1464,145.7,2024,Cycle Track - Contraflow,York St
+1324043.0,1348718400000,43.648345,-79.39329,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-09-27,2012,846,2.6,2016,Cycle Track,Peter St
+1324964.0,1348804800000,43.711745,-79.411693,Non-Fatal Injury,Rear End,Vehicle Owner,,Major Arterial,,2012-09-28,2012,285,360.3,2001,Signed Route (No Pavement Markings),Lytton Blvd
+1324692.0,1349150400000,43.654845,-79.37649,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2012-10-02,2012,1059,2.3,2003,Cycle Track,Shuter St
+1324973.0,1349323200000,43.677845,-79.39789,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2012-10-04,2012,1042,247.8,2011,Multi-Use Trail - Existing Connector,Ramsden Park Trl
+1326621.0,1349841600000,43.709145,-79.50589,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Collector,,2012-10-10,2012,1451,428.3,2024,Bike Lane,Pine St
+1326911.0,1349928000000,43.676945,-79.38949,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-10-11,2012,1229,2.6,2021,Cycle Track,Yonge St
+1326780.0,1349928000000,43.775824,-79.343715,Non-Fatal Injury,Turning Movement,Vehicle Owner,,Major Arterial,At Intersection,2012-10-11,2012,875,748.1,2006,Sharrows,Shaughnessy Blvd
+1344412.0,1350014400000,43.601245,-79.502986,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-10-12,2012,901,290.8,2007,Cycle Track,Birmingham St
+1321561.0,1350878400000,43.801845,-79.29429,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-10-22,2012,330,502.7,2001,Multi-Use Trail,East Highland Creek Trl
+1330074.0,1352091600000,43.654544,-79.42189,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-11-05,2012,1009,2.3,2010,Sharrows - Arterial,College St
+1324513.0,1352264400000,43.650045,-79.38629,Fatal,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-11-07,2012,1149,1.8,2020,Cycle Track,University Ave
+1326953.0,1352264400000,43.659243,-79.328388,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2012-11-07,2012,1036,10.2,2002,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+1325529.0,1352782800000,43.659045,-79.38209,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2012-11-13,2012,395,5.5,2001,Cycle Track,Gerrard St W
+1327099.0,1353646800000,43.671546,-79.448291,Fatal,Cyclist Collisions,Cyclist,Fatal,Minor Arterial,At Intersection,2012-11-23,2012,1051,1.5,2001,Bike Lane,Davenport Rd
+1335478.0,1353906000000,43.651645,-79.38279,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2012-11-26,2012,851,65.1,2014,Sharrows - Arterial,Bay St
+1340319.0,1355893200000,43.663345,-79.41309,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2012-12-19,2012,1405,0.8,2023,Bike Lane - Contraflow,Lennox St
+1344579.0,1358571600000,43.674745,-79.42829,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2013-01-19,2013,1279,1.2,2021,Bi-Directional Cycle Track,Davenport Rd
+1340591.0,1360731600000,43.648055,-79.399661,Non-Fatal Injury,Cyclist Collisions,Driver,Major,Major Arterial,,2013-02-13,2013,1356,0.7,2021,Sharrows,Augusta Ave
+1349064.0,1362200400000,43.829145,-79.27609,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Local,At Intersection,2013-03-02,2013,85,102.4,2001,Multi-Use Trail - Existing Connector,Milliken Park Trl
+1353008.0,1362718800000,43.668445,-79.31959,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,At Intersection,2013-03-08,2013,1058,0.0,2003,Cycle Track,Dundas St E
+1345603.0,1362891600000,43.658045,-79.44399,Non-Fatal Injury,Cyclist Collisions,Passenger,Minimal,Major Arterial,At Intersection,2013-03-10,2013,1261,2.8,2020,Cycle Track,Bloor St W
+1346813.0,1363406400000,43.819645,-79.32439,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2013-03-16,2013,142,557.6,2001,Multi-Use Trail - Entrance,L'Amoreaux Steeles Recreation Trl
+1350739.0,1363838400000,43.647116,-79.403972,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2013-03-21,2013,1130,75.2,2014,Bike Lane - Contraflow,Richmond St W
+1350654.0,1364616000000,43.677233,-79.496135,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2013-03-30,2013,139,144.4,2001,Multi-Use Trail - Entrance,Black Creek Trl
+1353734.0,1365048000000,43.648944,-79.395587,Non-Fatal Injury,Approaching,Vehicle Owner,,Major Arterial,,2013-04-04,2013,1177,112.3,2014,Cycle Track,Richmond St W
+1354394.0,1365134400000,43.658946,-79.439693,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2013-04-05,2013,1261,4.7,2020,Cycle Track,Bloor St W
+1354069.0,1365393600000,43.667945,-79.37899,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2013-04-08,2013,475,191.8,2001,Cycle Track,Wellesley St E
+1351458.0,1365739200000,43.821345,-79.31689,Non-Fatal Injury,Cyclist Collisions,Driver,Minor,Major Arterial,At Intersection,2013-04-12,2013,365,478.6,2001,Multi-Use Trail,Ww W Elmfield S Canongate
+1351606.0,1365825600000,43.773146,-79.283893,Fatal,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2013-04-13,2013,355,1581.0,2001,Multi-Use Trail,Birkdale Ravine Trl
+1357155.0,1366689600000,43.671645,-79.493686,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2013-04-23,2013,1306,242.2,2022,Sharrows,Jane St
+1361387.0,1367726400000,43.785245,-79.27169,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,,2013-05-05,2013,101,597.2,2001,Multi-Use Trail,East Highland Creek Trl
+1361719.0,1367899200000,43.692645,-79.315791,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2013-05-07,2013,1179,0.4,2017,Cycle Track,Woodbine Ave
+1355187.0,1367899200000,43.767646,-79.189586,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2013-05-07,2013,642,575.5,2007,Signed Route (No Pavement Markings),Galloway Rd
+1363588.0,1368417600000,43.665645,-79.40869,Non-Fatal Injury,SMV Other,Driver - Not Hit,,Major Arterial,,2013-05-13,2013,1266,2.8,2016,Cycle Track,Bloor St W
+1363452.0,1369022400000,43.639945,-79.38699,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2013-05-20,2013,729,48.3,2013,Multi-Use Trail - Boulevard,Waterfront Trl
+1365804.0,1369281600000,43.665745,-79.35139,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2013-05-23,2013,432,258.3,2001,Multi-Use Trail,Riverdale Park East Trl
+1366444.0,1370145600000,43.648845,-79.40459,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2013-06-02,2013,1346,208.1,2022,Bike Lane - Contraflow,Palmerston Ave
+1359211.0,1370232000000,43.698445,-79.43729,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2013-06-03,2013,1231,145.5,2021,Sharrows,Winona Dr
+1359371.0,1370318400000,43.617445,-79.54199,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2013-06-04,2013,671,1601.1,2007,Signed Route (No Pavement Markings),Thirtieth St
+1367433.0,1370318400000,43.654045,-79.37999,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2013-06-04,2013,1200,2.4,2003,Bike Lane,Shuter St
+1368851.0,1370923200000,43.825945,-79.29729,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2013-06-11,2013,1336,0.6,2022,Cycle Track,Steeles Ave E
+1360626.0,1371009600000,43.693645,-79.34819,Non-Fatal Injury,Cyclist Collisions,Passenger,,Major Arterial,At Intersection,2013-06-12,2013,1427,174.9,2024,Cycle Track,O'Connor Dr
+1369849.0,1371096000000,43.652245,-79.36799,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2013-06-13,2013,1111,4.3,2015,Cycle Track,Adelaide St E
+1362811.0,1371700800000,43.697945,-79.57379,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2013-06-20,2013,414,2284.5,2001,Multi-Use Trail - Existing Connector,Humber Creek Trl
+1372963.0,1371787200000,43.674456,-79.397746,Non-Fatal Injury,Sideswipe,Driver,,Major Arterial,,2013-06-21,2013,311,3.0,2001,Cycle Track,Davenport Rd
+1386246.0,1371960000000,43.635951,-79.442912,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2013-06-23,2013,449,17.6,2001,Multi-Use Trail,Martin Goodman / Waterfront Trl
+1373473.0,1372132800000,43.650145,-79.38979,Non-Fatal Injury,Pedestrian Collisions,Cyclist,,Major Arterial,,2013-06-25,2013,1177,86.7,2014,Cycle Track,Richmond St W
+1373747.0,1372132800000,43.674491,-79.432575,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Intersection Related,2013-06-25,2013,1049,6.2,2001,Bike Lane,Davenport Rd
+1366140.0,1372305600000,43.675545,-79.42309,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2013-06-27,2013,1168,0.6,2007,Bike Lane,Christie St
+1375838.0,1372910400000,43.643866,-79.368961,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2013-07-04,2013,1270,5.2,2001,Multi-Use Trail - Boulevard,Martin Goodman Trl
+1374452.0,1373256000000,43.708598,-79.365428,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2013-07-08,2013,1262,804.7,2021,Bike Lane,Eglinton Ave E
+1366122.0,1373515200000,43.676545,-79.35889,Non-Fatal Injury,Pedestrian Collisions,Pedestrian,,Minor Arterial,,2013-07-11,2013,1144,37.0,2020,Cycle Track,Danforth Ave
+1377196.0,1373601600000,43.688601,-79.44736,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Major Arterial,At Intersection,2013-07-12,2013,929,350.0,2008,Bike Lane,Rogers Rd
+1379135.0,1374033600000,43.675551,-79.423084,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2013-07-17,2013,1168,0.1,2007,Bike Lane,Christie St
+1379733.0,1374638400000,43.691493,-79.287105,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2013-07-24,2013,1296,104.9,2022,Cycle Track,Danforth Ave
+1380543.0,1374638400000,43.643408,-79.391277,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2013-07-24,2013,1143,0.2,2019,Bike Lane,Blue Jays Way
+1380106.0,1374724800000,43.642501,-79.5079,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At Intersection,2013-07-25,2013,1065,114.1,2004,Bike Lane,Royal York Rd
+1380620.0,1374984000000,43.664683,-79.32397,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,At Intersection,2013-07-28,2013,914,112.1,2007,Bike Lane,Greenwood Ave
+1381080.0,1375329600000,43.764334,-79.574855,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2013-08-01,2013,182,722.0,2001,Multi-Use Trail,Humber River Recreational Trl
+1369145.0,1375416000000,43.674745,-79.39289,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2013-08-02,2013,311,4.7,2001,Cycle Track,Davenport Rd
+1372200.0,1376107200000,43.656737,-79.399577,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2013-08-10,2013,390,134.8,2001,Cycle Track,College St
+1382388.0,1376366400000,43.677951,-79.443073,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,At Intersection,2013-08-13,2013,1053,573.3,2001,Bike Lane,Davenport Rd
+1370609.0,1376539200000,43.651297,-79.410907,Non-Fatal Injury,Cyclist Collisions,Driver,Minor,Major Arterial,,2013-08-15,2013,1345,203.5,2022,Bike Lane - Contraflow,Palmerston Ave
+1371962.0,1377230400000,43.668147,-79.441814,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2013-08-23,2013,1515,216.5,2025,Bike Lane - Contraflow,Emerson Ave
+1383479.0,1377230400000,43.671061,-79.328082,Non-Fatal Injury,Turning Movement,Vehicle Owner,,Minor Arterial,,2013-08-23,2013,914,0.1,2007,Bike Lane,Greenwood Ave
+1383447.0,1377230400000,43.743292,-79.406482,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2013-08-23,2013,206,67.6,2001,Multi-Use Trail - Connector,York Mills Park Trl
+1372585.0,1377662400000,43.738246,-79.270458,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2013-08-28,2013,706,361.3,2011,Multi-Use Trail,Gatineau Hydro Corridor Trl
+1384125.0,1378008000000,43.66075,-79.413425,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2013-09-01,2013,474,1.1,2001,Cycle Track,Harbord St
+1373362.0,1378094400000,43.642237,-79.56599,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2013-09-02,2013,944,466.0,2009,Bike Lane,Renforth Dr
+1385469.0,1378699200000,43.653514,-79.340778,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2013-09-09,2013,1036,33.3,2002,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+1386897.0,1379217600000,43.669692,-79.43275,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2013-09-15,2013,467,289.7,2001,Sharrows,Hallam St
+1376061.0,1379476800000,43.602343,-79.497989,Fatal,Cyclist Collisions,Passenger,,Major Arterial,,2013-09-18,2013,997,1.3,2018,Bi-Directional Cycle Track,Lake Shore Blvd W
+1387238.0,1379736000000,43.647116,-79.403972,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2013-09-21,2013,1130,75.2,2014,Bike Lane - Contraflow,Richmond St W
+1387644.0,1380168000000,43.654845,-79.420291,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2013-09-26,2013,1150,3.3,2001,Bike Lane - Contraflow,Shaw St
+1387708.0,1380686400000,43.648146,-79.38219,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2013-10-02,2013,1464,111.9,2024,Cycle Track - Contraflow,York St
+1387683.0,1380772800000,43.733699,-79.342525,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2013-10-03,2013,1026,194.7,2002,Multi-Use Trail,Moccasin Trl
+1387944.0,1381291200000,43.674498,-79.432582,Non-Fatal Injury,Cyclist Collisions,Vehicle Owner,,Minor Arterial,At Intersection,2013-10-09,2013,1049,5.4,2001,Bike Lane,Davenport Rd
+1380946.0,1381896000000,43.652507,-79.397853,Fatal,Cyclist Collisions,Vehicle Owner,,Major Arterial,,2013-10-16,2013,500,349.2,2001,Bike Lane,Beverley St
+1382346.0,1382328000000,43.752963,-79.258067,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,,2013-10-21,2013,1082,39.0,2011,Multi-Use Trail,Gatineau Hydro Corridor Trl
+1381878.0,1382328000000,43.817439,-79.222263,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,,2013-10-21,2013,816,24.0,2008,Bike Lane,Finch Ave E
+1386051.0,1382414400000,43.656409,-79.40768,Non-Fatal Injury,Cyclist Collisions,Driver,Major,Major Arterial,At Intersection,2013-10-22,2013,390,6.5,2001,Cycle Track,College St
+1384542.0,1382932800000,43.672,-79.445606,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Minor Arterial,At Intersection,2013-10-28,2013,1050,0.0,2001,Bike Lane,Davenport Rd
+1388488.0,1383278400000,43.636473,-79.399638,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,,2013-11-01,2013,37,129.0,2001,Bi-Directional Cycle Track,Queens Quay W
+3001005166.0,1384923600000,43.751868,-79.467212,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,,2013-11-20,2013,1435,403.0,2024,Sharrows,Dufferin St
+3001015663.0,1385096400000,43.664099,-79.398433,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Intersection Related,2013-11-22,2013,388,0.6,2001,Bike Lane,St George St
+3001090818.0,1386133200000,43.694903,-79.279659,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,At Intersection,2013-12-04,2013,84,497.6,2001,Multi-Use Trail,Warden Woods Park Trl / Gus Harris Trl
+4001460471.0,1391403600000,43.681517,-79.467433,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2014-02-03,2014,929,40.9,2008,Bike Lane,Rogers Rd
+4001910374.0,1396929600000,43.663043,-79.402095,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2014-04-08,2014,474,1.3,2001,Cycle Track,Harbord St
+4001888181.0,1397448000000,43.72042,-79.609165,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2014-04-14,2014,457,294.3,2001,Multi-Use Trail,West Humber Trl
+4001931404.0,1398052800000,43.760081,-79.182796,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2014-04-21,2014,656,0.1,2007,Sharrows - Wayfinding,Morningside Ave
+4001952133.0,1398312000000,43.665415,-79.465877,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2014-04-24,2014,982,187.9,2009,Bike Lane,Annette St
+4001953344.0,1398398400000,43.649573,-79.429813,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Minor Arterial,Non Intersection,2014-04-25,2014,1365,0.1,2023,Bike Lane - Contraflow,Gladstone Ave
+4002017268.0,1399262400000,43.683406,-79.311847,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2014-05-05,2014,1179,0.9,2017,Cycle Track,Woodbine Ave
+4002018320.0,1399262400000,43.673918,-79.307918,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2014-05-05,2014,998,0.3,2017,Bike Lane,Woodbine Ave
+4002062071.0,1399867200000,43.666724,-79.331714,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2014-05-12,2014,1058,1.4,2003,Cycle Track,Dundas St E
+4002159560.0,1401076800000,43.760329,-79.361652,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2014-05-26,2014,354,617.4,2001,Multi-Use Trail,Betty Sutherland Trl
+4002160939.0,1401163200000,43.7741,-79.527782,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2014-05-27,2014,1323,833.0,2022,Cycle Track,Shoreham Dr
+4002168339.0,1401249600000,43.642623,-79.382777,Non-Fatal Injury,Cyclist Collisions,Driver,Major,Minor Arterial,Non Intersection,2014-05-28,2014,617,102.3,2008,Cycle Track,Lower Simcoe St
+4002199584.0,1401595200000,43.665461,-79.469447,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2014-06-01,2014,982,276.5,2009,Bike Lane,Annette St
+4002291464.0,1402718400000,43.75064,-79.562839,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At/Near Private Drive,2014-06-14,2014,178,487.8,2001,Multi-Use Trail - Entrance,Humber River Recreational Trl
+4000008445.0,1402977600000,43.778929,-79.139507,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At/Near Private Drive,2014-06-17,2014,663,239.7,2007,Signed Route (No Pavement Markings),Port Union Rd
+4008024139.0,1403150400000,43.783209,-79.487293,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2014-06-19,2014,290,847.9,1999,Multi-Use Trail,Chimneystack Rd Trail
+4002366263.0,1403150400000,43.649428,-79.424739,Non-Fatal Injury,Cyclist Collisions,Passenger,,Minor Arterial,Non Intersection,2014-06-19,2014,798,373.8,2015,Sharrows,Argyle St
+4002352031.0,1403496000000,43.64765,-79.384799,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,Intersection Related,2014-06-23,2014,1341,0.1,2022,Cycle Track,University Ave
+4002478309.0,1405051200000,43.708121,-79.29568,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2014-07-11,2014,1166,159.1,2008,Bike Lane,Dawes Rd
+4002496866.0,1405310400000,43.771983,-79.413562,Non-Fatal Injury,Turning Movement,Driver,,Major Arterial,At Intersection,2014-07-14,2014,1151,808.6,2020,Cycle Track,Willowdale Ave
+4002525835.0,1405656000000,43.660868,-79.373523,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2014-07-18,2014,502,9.1,2001,Cycle Track,Gerrard St E
+4002524694.0,1405656000000,43.756663,-79.517566,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2014-07-18,2014,1069,329.6,2011,Multi-Use Trail,Finch Corridor Trl
+4002596710.0,1406606400000,43.662455,-79.35136,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2014-07-29,2014,1178,0.9,2020,Cycle Track,Dundas St E
+4002604819.0,1406692800000,43.710009,-79.382236,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2014-07-30,2014,1096,312.0,2006,Signed Route (No Pavement Markings),Broadway Ave
+4002616805.0,1406865600000,43.798106,-79.21767,Fatal,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2014-08-01,2014,1357,1461.5,2022,Multi-Use Trail,The Meadoway
+4002616859.0,1406865600000,43.693019,-79.307636,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At Intersection,2014-08-01,2014,1085,280.9,2005,Signed Route (No Pavement Markings),Main St
+4002621781.0,1406952000000,43.680205,-79.43246,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2014-08-02,2014,1237,1.1,2021,Sharrows,Winona Dr
+4000009508.0,1408248000000,43.680213,-79.289912,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2014-08-17,2014,533,656.1,2005,Signed Route (No Pavement Markings),Main St
+4002723007.0,1408248000000,43.680282,-79.289921,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2014-08-17,2014,533,655.8,2005,Signed Route (No Pavement Markings),Main St
+4002735786.0,1408420800000,43.652896,-79.429668,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2014-08-19,2014,1009,1.7,2010,Sharrows - Arterial,College St
+4002750756.0,1408680000000,43.671954,-79.370693,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2014-08-22,2014,7,5.7,2001,Cycle Track,Bloor St E
+4002755635.0,1408680000000,43.663146,-79.51839,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2014-08-22,2014,943,0.8,2008,Bike Lane,Royal York Rd
+4002781365.0,1409025600000,43.682765,-79.463306,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Intersection Related,2014-08-26,2014,929,0.6,2008,Bike Lane,Rogers Rd
+4002824583.0,1409284800000,43.667224,-79.373737,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Intersection Related,2014-08-29,2014,1217,5.3,2008,Cycle Track,Wellesley St E
+4002803863.0,1409371200000,43.642298,-79.427852,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2014-08-30,2014,988,61.9,2010,Bike Lane,Dufferin St
+4002856687.0,1409976000000,43.667918,-79.456767,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,Non Intersection,2014-09-06,2014,731,127.3,2013,Signed Route (No Pavement Markings),Osler St
+4002987190.0,1411704000000,43.733313,-79.452823,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2014-09-26,2014,1214,537.5,2020,Sharrows,Faywood Blvd
+4003007939.0,1411963200000,43.654898,-79.420261,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2014-09-29,2014,1150,0.6,2001,Bike Lane - Contraflow,Shaw St
+4003073382.0,1412827200000,43.735335,-79.290637,Fatal,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2014-10-09,2014,443,2.2,2001,Multi-Use Trail,Gatineau Hydro Corridor Trl
+4003142204.0,1413777600000,43.651881,-79.381709,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2014-10-20,2014,851,1.6,2014,Sharrows - Arterial,Bay St
+4003192512.0,1414468800000,43.723372,-79.302089,Fatal,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2014-10-28,2014,1262,154.3,2021,Bike Lane,Eglinton Ave E
+4003213460.0,1414728000000,43.717257,-79.595607,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2014-10-31,2014,498,907.0,2001,Multi-Use Trail,West Humber Trl
+4003325282.0,1416286800000,43.792102,-79.42686,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2014-11-18,2014,1061,1125.7,2011,Multi-Use Trail,Finch Corridor Trl
+4003374622.0,1416978000000,43.78147,-79.224178,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Local,At/Near Private Drive,2014-11-26,2014,1202,337.9,2011,Multi-Use Trail - Boulevard,Ellesmere Rd
+4003399384.0,1417323600000,43.747107,-79.449291,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At/Near Private Drive,2014-11-30,2014,1214,2.2,2020,Sharrows,Faywood Blvd
+4003521992.0,1419051600000,43.661971,-79.425647,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2014-12-20,2014,1413,1.8,2020,Cycle Track,Bloor St W
+,1420779600000,43.654383,-79.398639,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2015-01-09,2015,500,353.3,2001,Bike Lane,Beverley St
+,1420952400000,43.687747,-79.270908,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2015-01-11,2015,755,0.4,2012,Sharrows - Wayfinding,Warden Ave
+,1426824000000,43.638571,-79.429126,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2015-03-20,2015,988,405.2,2010,Bike Lane,Dufferin St
+,1427083200000,43.665728,-79.375522,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,At Intersection,2015-03-23,2015,475,87.9,2001,Cycle Track,Wellesley St E
+,1431230400000,43.661627,-79.380183,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2015-05-10,2015,40,225.2,2001,Cycle Track,Gerrard St E
+,1431576000000,43.686713,-79.405063,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,Non Intersection,2015-05-14,2015,495,1.6,2005,Sharrows - Wayfinding,Dunvegan Rd
+,1432008000000,43.679423,-79.382312,Fatal,Cyclist Collisions,Cyclist,Fatal,Collector,,2015-05-19,2015,173,118.2,2001,Multi-Use Trail,Beltline Trl
+,1432180800000,43.646811,-79.376933,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2015-05-21,2015,930,0.7,2008,Bike Lane,Yonge St
+,1432353600000,43.622958,-79.481197,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2015-05-23,2015,806,1.6,2016,Bike Lane,Lake Shore Blvd W
+,1432785600000,43.641295,-79.401637,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2015-05-28,2015,974,146.4,2018,Multi-Use Trail,Garrison Common Trl
+,1432958400000,43.657214,-79.45267,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2015-05-30,2015,1337,99.6,2022,Cycle Track,Bloor St W
+,1433649600000,43.725032,-79.402156,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2015-06-07,2015,579,287.0,2006,Signed Route (No Pavement Markings),Duplex Ave
+,1433649600000,43.646323,-79.416911,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,Non Intersection,2015-06-07,2015,231,1.1,2001,Sharrows,Shaw St
+,1433736000000,43.660639,-79.443607,Non-Fatal Injury,Angle,Driver,,Minor Arterial,At Intersection,2015-06-08,2015,1515,164.6,2025,Bike Lane - Contraflow,Emerson Ave
+,1433995200000,43.759272,-79.507922,Fatal,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2015-06-11,2015,356,217.9,2001,Multi-Use Trail,Black Creek Trl
+,1434168000000,43.786685,-79.384326,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2015-06-13,2015,422,417.6,2001,Multi-Use Trail,East Don River Trl
+,1434168000000,43.674712,-79.396594,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,At Intersection,2015-06-13,2015,311,1.6,2001,Cycle Track,Davenport Rd
+,1434513600000,43.771262,-79.37704,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At Intersection,2015-06-17,2015,1105,618.9,2013,Bike Lane,Esther Shiner Blvd
+,1434772800000,43.662905,-79.374339,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2015-06-20,2015,1358,107.5,2001,Cycle Track,Sherbourne St
+,1435118400000,43.669894,-79.318042,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Non Intersection,2015-06-24,2015,1058,133.8,2003,Cycle Track,Dundas St E
+,1437105600000,43.674845,-79.407108,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,Intersection Related,2015-07-17,2015,387,294.2,2001,Bike Lane,St George St
+,1437710400000,43.654383,-79.398639,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2015-07-24,2015,500,353.3,2001,Bike Lane,Beverley St
+,1438920000000,43.778842,-79.3325,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,Intersection Related,2015-08-07,2015,1188,595.7,2020,Cycle Track,Huntingwood Dr
+,1439265600000,43.663642,-79.463794,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,At Intersection,2015-08-11,2015,982,1.1,2009,Bike Lane,Annette St
+,1439352000000,43.715689,-79.531894,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2015-08-12,2015,35,557.7,2001,Multi-Use Trail,Humber River Recreational Trl
+,1439611200000,43.694426,-79.449741,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2015-08-15,2015,1182,209.3,2020,Bike Lane,Vaughan Rd
+,1440043200000,43.648303,-79.485736,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2015-08-20,2015,1374,1.7,2023,Cycle Track,Bloor St W
+,1440302400000,43.628993,-79.55492,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Major Arterial,At Intersection,2015-08-23,2015,378,823.1,2001,Park Road,Elmcrest Creek Trl
+,1440993600000,43.642317,-79.383968,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Minor Arterial,At Intersection,2015-08-31,2015,617,0.8,2008,Cycle Track,Lower Simcoe St
+,1442376000000,43.601107,-79.516086,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,Non Intersection,2015-09-16,2015,1076,1.8,2004,Cycle Track,Birmingham St
+,1442980800000,43.653514,-79.340778,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2015-09-23,2015,1036,33.3,2002,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+,1443067200000,43.64659,-79.383029,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2015-09-24,2015,1418,88.2,2024,Cycle Track,University Ave
+,1443326400000,43.663642,-79.463794,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2015-09-27,2015,982,1.1,2009,Bike Lane,Annette St
+,1443326400000,43.666476,-79.375842,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2015-09-27,2015,475,1.4,2001,Cycle Track,Wellesley St E
+,1443326400000,43.698958,-79.264797,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2015-09-27,2015,767,620.3,2012,Sharrows - Wayfinding,Lakehurst Dr
+,1443499200000,43.7839,-79.231899,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2015-09-29,2015,1250,792.5,2021,Multi-Use Trail - Boulevard,Ellesmere Rd
+,1443672000000,43.662856,-79.367381,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2015-10-01,2015,393,96.7,2001,Bike Lane,Gerrard St E
+,1443931200000,43.663966,-79.521785,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,At Intersection,2015-10-04,2015,1409,0.0,2024,Signed Route (No Pavement Markings),The Kingsway
+,1443931200000,43.656211,-79.408946,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2015-10-04,2015,390,0.3,2001,Cycle Track,College St
+,1444104000000,43.640975,-79.417232,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2015-10-06,2015,1161,51.6,2020,Bi-Directional Cycle Track,Douro St
+,1444795200000,43.671149,-79.382335,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2015-10-14,2015,1181,8.6,2020,Cycle Track,Bloor St E
+,1445313600000,43.643004,-79.424808,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2015-10-20,2015,1465,193.2,2024,Bike Lane,Gladstone Ave
+,1445486400000,43.642199,-79.402004,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At/Near Private Drive,2015-10-22,2015,1156,50.6,2001,Bi-Directional Cycle Track,Wellington St W
+,1445832000000,43.727404,-79.480113,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2015-10-26,2015,1504,568.3,2018,Bi-Directional Cycle Track,Stanley Greene Blvd
+,1446526800000,43.711352,-79.592754,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,Intersection Related,2015-11-03,2015,498,1548.9,2001,Multi-Use Trail,West Humber Trl
+,1446958800000,43.737162,-79.34344,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2015-11-08,2015,421,319.9,2001,Multi-Use Trail,Duncairn Park Trl
+,1447131600000,43.804766,-79.284869,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,Non Intersection,2015-11-10,2015,330,326.3,2001,Multi-Use Trail,East Highland Creek Trl
+,1448600400000,43.648932,-79.450061,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2015-11-27,2015,908,297.9,2015,Sharrows,High Park Blvd
+,1449550800000,43.668948,-79.404765,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Intersection Related,2015-12-08,2015,253,1.7,2001,Signed Route (No Pavement Markings),Lowther Ave
+,1449982800000,43.651126,-79.458499,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2015-12-13,2015,31,281.6,2001,Multi-Use Trail,Howard Park Ave
+,1450587600000,43.672553,-79.440799,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2015-12-20,2015,1053,50.9,2001,Bike Lane,Davenport Rd
+,1450760400000,43.663119,-79.373019,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Minor Arterial,At Intersection,2015-12-22,2015,1358,1.0,2001,Cycle Track,Sherbourne St
+,1453438800000,43.637419,-79.428684,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At/Near Private Drive,2016-01-22,2016,1391,487.3,2022,Sharrows,Dufferin St
+,1453525200000,43.614146,-79.55611,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2016-01-23,2016,1455,929.2,2018,Multi-Use Trail,Etobicoke Creek Trail
+,1455944400000,43.755355,-79.221088,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2016-02-20,2016,75,361.5,2001,Multi-Use Trail,West Highland Creek Trl/Thompson Memorial Park Trl
+,1458446400000,43.650939,-79.43996,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2016-03-20,2016,808,1.3,2016,Bike Lane,Lansdowne Ave
+,1459396800000,43.656649,-79.406482,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2016-03-31,2016,390,6.6,2001,Cycle Track,College St
+,1461729600000,43.662345,-79.376674,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2016-04-27,2016,502,219.7,2001,Cycle Track,Gerrard St E
+,1461902400000,43.658335,-79.434764,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,At Intersection,2016-04-29,2016,1261,174.7,2020,Cycle Track,Bloor St W
+,1462852800000,43.753218,-79.53622,Non-Fatal Injury,Cyclist Collisions,Cyclist,Minimal,Major Arterial,At Intersection,2016-05-10,2016,1014,697.6,2018,Multi-Use Trail,Humber River Recreational Trl extension
+,1463284800000,43.649394,-79.420032,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2016-05-15,2016,382,148.2,2001,Sharrows,Shaw St
+,1463544000000,43.679186,-79.42467,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At/Near Private Drive,2016-05-18,2016,1168,0.5,2007,Bike Lane,Christie St
+,1464408000000,43.650012,-79.386249,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2016-05-28,2016,1149,0.2,2020,Cycle Track,University Ave
+,1464753600000,43.649817,-79.435558,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2016-06-01,2016,870,1.5,2014,Sharrows,Brock Ave
+,1465444800000,43.647845,-79.390285,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2016-06-09,2016,1112,0.9,2014,Cycle Track,Adelaide St W
+,1465876800000,43.646952,-79.374179,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,Non Intersection,2016-06-14,2016,1519,11.0,2025,Bi-Directional Cycle Track,The Esplanade
+,1466395200000,43.795184,-79.237384,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,Intersection Related,2016-06-20,2016,1199,2063.6,2020,Cycle Track,Huntingwood Dr
+,1467172800000,43.679877,-79.482257,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,At Intersection,2016-06-29,2016,426,637.6,2001,Multi-Use Trail,Lavender Creek Trl
+,1467259200000,43.720904,-79.508617,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2016-06-30,2016,244,337.7,2001,Multi-Use Trail,Black Creek Trl
+,1467691200000,43.671199,-79.423724,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,Non Intersection,2016-07-05,2016,1168,181.5,2007,Bike Lane,Christie St
+,1468209600000,43.659266,-79.366695,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2016-07-11,2016,1172,285.7,2003,Cycle Track,Shuter St
+,1468296000000,43.698767,-79.406146,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2016-07-12,2016,424,55.3,2001,Multi-Use Trail,Kay Gardiner Beltline Trl
+,1468296000000,43.689421,-79.348804,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2016-07-12,2016,1086,1.5,2005,Bike Lane,Cosburn Ave
+,1468900800000,43.646899,-79.401088,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2016-07-19,2016,1240,8.8,2014,Cycle Track,Richmond St W
+,1469073600000,43.653208,-79.563464,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2016-07-21,2016,1159,203.9,2001,Bike Lane,Rathburn Rd
+,1469332800000,43.768347,-79.319797,Non-Fatal Injury,Cyclist Collisions,Cyclist,,Major Arterial,Non Intersection,2016-07-24,2016,1188,1401.4,2020,Cycle Track,Huntingwood Dr
+,1469419200000,43.727336,-79.26588,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2016-07-25,2016,1262,568.9,2021,Bike Lane,Eglinton Ave E
+,1469764800000,43.769675,-79.52058,Non-Fatal Injury,Cyclist Collisions,Cyclist,,Major Arterial,Non Intersection,2016-07-29,2016,1323,93.9,2022,Cycle Track,Shoreham Dr
+,1471320000000,43.6123,-79.562633,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2016-08-16,2016,1033,548.9,2018,Multi-Use Trail,Etobicoke Creek Trail at Sherway
+,1472184000000,43.752097,-79.303737,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At/Near Private Drive,2016-08-26,2016,443,2117.7,2001,Multi-Use Trail,Gatineau Hydro Corridor Trl
+,1472702400000,43.682048,-79.46651,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Intersection Related,2016-09-01,2016,929,3.5,2008,Bike Lane,Rogers Rd
+,1472788800000,43.691004,-79.401546,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2016-09-02,2016,495,401.4,2005,Sharrows - Wayfinding,Dunvegan Rd
+,1472961600000,43.663905,-79.358226,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Non Intersection,2016-09-04,2016,394,9.3,2001,Bike Lane,Gerrard St E
+,1473048000000,43.663439,-79.371478,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Intersection Related,2016-09-05,2016,1369,80.9,2023,Cycle Track - Contraflow,Ontario St
+,1473998400000,43.777972,-79.31116,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2016-09-16,2016,1188,774.7,2020,Cycle Track,Huntingwood Dr
+,1474344000000,43.665316,-79.409953,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2016-09-20,2016,1266,9.8,2016,Cycle Track,Bloor St W
+,1474689600000,43.785277,-79.278529,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2016-09-24,2016,1276,533.6,2021,Sharrows - Wayfinding,Agincourt Dr
+,1475467200000,43.703021,-79.476772,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2016-10-03,2016,1077,1221.9,2004,Multi-Use Trail,Beltline Trl
+,1475640000000,43.674296,-79.367328,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2016-10-05,2016,1223,5.5,2001,Cycle Track,Bloor St E
+,1476849600000,43.651053,-79.436054,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2016-10-19,2016,870,0.9,2014,Sharrows,Brock Ave
+,1478145600000,43.668101,-79.369525,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Minor Arterial,At Intersection,2016-11-03,2016,529,8.3,2005,Sharrows,Wellesley St E
+,1479531600000,43.812064,-79.301906,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2016-11-19,2016,465,22.5,2001,Multi-Use Trail,Finch Corridor Trl
+,1481000400000,43.665316,-79.409953,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2016-12-06,2016,1266,9.8,2016,Cycle Track,Bloor St W
+,1485493200000,43.646239,-79.377826,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2017-01-27,2017,930,86.7,2008,Bike Lane,Yonge St
+,1488085200000,43.659106,-79.398532,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,Non Intersection,2017-02-26,2017,390,97.1,2001,Cycle Track,College St
+,1489377600000,43.81272,-79.274318,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,At Intersection,2017-03-13,2017,438,254.2,2001,Multi-Use Trail,East Highland Creek Trl
+,1490068800000,43.65082,-79.346919,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-03-21,2017,1520,8.5,2025,Multi-Use Trail,Biidaasige Park Trl
+,1490328000000,43.780406,-79.412273,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-03-24,2017,1204,232.9,2017,Multi-Use Trail - Boulevard,Finch Corridor Trl
+,1492488000000,43.755385,-79.438442,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2017-04-18,2017,1433,365.7,2024,Sharrows,Codsell Ave
+,1493697600000,43.728068,-79.574611,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-05-02,2017,1294,8.8,2022,Sharrows,Brookmere Rd
+,1494043200000,43.657344,-79.381328,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-05-06,2017,40,203.1,2001,Cycle Track,Gerrard St E
+,1494388800000,43.658881,-79.394641,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-05-10,2017,390,7.6,2001,Cycle Track,College St
+,1494475200000,43.678198,-79.34827,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2017-05-11,2017,1144,7.4,2020,Cycle Track,Danforth Ave
+,1494648000000,43.640685,-79.411426,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2017-05-13,2017,1100,0.9,2006,Bike Lane,Strachan Ave
+,1494993600000,43.701914,-79.352802,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2017-05-17,2017,264,1.5,2001,Bike Lane,Millwood Rd
+,1495512000000,43.664771,-79.341571,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2017-05-23,2017,1058,8.4,2003,Cycle Track,Dundas St E
+,1495598400000,43.635432,-79.441371,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,Non Intersection,2017-05-24,2017,449,6.1,2001,Multi-Use Trail,Martin Goodman / Waterfront Trl
+,1495684800000,43.711058,-79.391185,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-05-25,2017,1096,8.4,2006,Signed Route (No Pavement Markings),Broadway Ave
+,1496203200000,43.787841,-79.183223,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Intersection Related,2017-05-31,2017,1190,3.0,2009,Bike Lane - Buffered,Conlins Rd
+,1496462400000,43.67528,-79.45473,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2017-06-03,2017,1513,439.2,2025,Bike Lane - Contraflow,Silverthorn Ave
+,1496808000000,43.652568,-79.432521,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2017-06-07,2017,1009,1.0,2010,Sharrows - Arterial,College St
+,1496808000000,43.655352,-79.385181,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-06-07,2017,851,123.6,2014,Sharrows - Arterial,Bay St
+,1496894400000,43.674872,-79.395358,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,Non Intersection,2017-06-08,2017,311,10.7,2001,Cycle Track,Davenport Rd
+,1496980800000,43.683394,-79.323482,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2017-06-09,2017,1144,0.4,2020,Cycle Track,Danforth Ave
+,1497153600000,43.715914,-79.304904,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2017-06-11,2017,889,618.0,2015,Signed Route (No Pavement Markings),Bermondsey Rd
+,1498622400000,43.679412,-79.342189,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2017-06-28,2017,1144,7.7,2020,Cycle Track,Danforth Ave
+,1498795200000,43.676146,-79.494518,Fatal,Cyclist Collisions,Cyclist,Fatal,Collector,Non Intersection,2017-06-30,2017,139,90.1,2001,Multi-Use Trail - Entrance,Black Creek Trl
+,1499054400000,43.686568,-79.401454,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-07-03,2017,307,200.7,2001,Bike Lane,Poplar Plains Rd
+,1499313600000,43.687876,-79.58678,Non-Fatal Injury,Cyclist Collisions,Driver,Major,Major Arterial,At Intersection,2017-07-06,2017,460,2007.7,2001,Multi-Use Trail - Boulevard,Eglinton Ave West Trl
+,1499313600000,43.687918,-79.302562,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2017-07-06,2017,1144,8.4,2020,Cycle Track,Danforth Ave
+,1500350400000,43.757689,-79.409946,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,Non Intersection,2017-07-18,2017,1481,559.9,2024,Cycle Track,Sheppard Ave E
+,1501041600000,43.652083,-79.404804,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-07-26,2017,977,191.2,2017,Sharrows,Wales Ave
+,1501560000000,43.652007,-79.396526,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Local,At Intersection,2017-08-01,2017,884,257.9,2014,Sharrows,Soho St
+,1503028800000,43.734683,-79.446399,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-08-18,2017,1214,8.7,2020,Sharrows,Faywood Blvd
+,1503288000000,43.659789,-79.399905,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-08-21,2017,390,199.0,2001,Cycle Track,College St
+,1503460800000,43.683879,-79.300121,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2017-08-23,2017,288,3.0,2001,Signed Route (No Pavement Markings),Main St
+,1504065600000,43.663512,-79.390605,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-08-30,2017,1487,1.9,2020,Cycle Track,Queen's Park Cres
+,1504152000000,43.73429,-79.404529,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-08-31,2017,548,328.7,2006,Signed Route (No Pavement Markings),Ridley Blvd
+,1504670400000,43.685328,-79.293407,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2017-09-06,2017,1296,499.9,2022,Cycle Track,Danforth Ave
+,1504843200000,43.701991,-79.373752,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-09-08,2017,1007,601.1,2010,Bike Lane,Moore Ave
+,1505188800000,43.691332,-79.340617,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Minor Arterial,At Intersection,2017-09-12,2017,1086,8.5,2005,Bike Lane,Cosburn Ave
+,1505275200000,43.665908,-79.407436,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-09-13,2017,1154,2.3,2020,Bike Lane - Contraflow,Brunswick Ave
+,1505620800000,43.630351,-79.419742,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-09-17,2017,450,5.8,2001,Multi-Use Trail,Martin Goodman / Waterfront Trl
+,1505707200000,43.631358,-79.429141,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-09-18,2017,983,29.6,2009,Multi-Use Trail,Martin Goodman / Waterfront Trl
+,1506225600000,43.698622,-79.451267,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-09-24,2017,1077,72.2,2004,Multi-Use Trail,Beltline Trl
+,1506830400000,43.674288,-79.434612,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2017-10-01,2017,1049,0.8,2001,Bike Lane,Davenport Rd
+,1506830400000,43.666583,-79.403827,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-10-01,2017,1266,9.1,2016,Cycle Track,Bloor St W
+,1507089600000,43.724085,-79.264446,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2017-10-04,2017,1262,946.3,2021,Bike Lane,Eglinton Ave E
+,1507089600000,43.666583,-79.403827,Non-Fatal Injury,Cyclist Collisions,Cyclist,,Major Arterial,At Intersection,2017-10-04,2017,1266,9.1,2016,Cycle Track,Bloor St W
+,1508299200000,43.63795,-79.431827,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,At Intersection,2017-10-18,2017,871,391.1,2014,Sharrows,Brock Ave
+,1508558400000,43.787329,-79.415561,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Non Intersection,2017-10-21,2017,247,226.4,2001,Multi-Use Trail - Connector,Newtonbrook Park Trl
+,1509076800000,43.743193,-79.582073,Non-Fatal Injury,Cyclist Collisions,Cyclist,Minor,Major Arterial,At Intersection,2017-10-27,2017,1246,8.5,2004,Multi-Use Trail - Boulevard,Kipling Ave Bicycle Trl
+,1510117200000,43.692324,-79.477252,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Non Intersection,2017-11-08,2017,1415,292.5,2024,Bike Lane,Eglinton Ave W
+,1511413200000,43.680293,-79.289165,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-11-23,2017,533,716.6,2005,Signed Route (No Pavement Markings),Main St
+,1511586000000,43.629279,-79.553577,Non-Fatal Injury,Cyclist Collisions,Cyclist,,Major Arterial,Non Intersection,2017-11-25,2017,378,928.7,2001,Park Road,Elmcrest Creek Trl
+,1512018000000,43.811564,-79.323375,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2017-11-30,2017,677,339.5,2011,Multi-Use Trail - Entrance,L'Amoreaux Steeles Recreation Trl
+,1513314000000,43.812712,-79.321346,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,Non Intersection,2017-12-15,2017,676,455.6,2011,Multi-Use Trail,L'Amoreaux Steeles Recreation Trl
+,1513746000000,43.654326,-79.422664,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,At Intersection,2017-12-20,2017,1009,7.0,2010,Sharrows - Arterial,College St
+,1516597200000,43.79074,-79.452991,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2018-01-22,2018,77,521.7,2001,Multi-Use Trail,G Ross Lord Park Trl
+,1516597200000,43.701487,-79.365566,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At Intersection,2018-01-22,2018,1007,721.8,2010,Bike Lane,Moore Ave
+,1517634000000,43.6887,-79.477329,Non-Fatal Injury,Cyclist Collisions,Other,,Local,Non Intersection,2018-02-03,2018,1415,99.4,2024,Bike Lane,Eglinton Ave W
+,1523592000000,43.685553,-79.55466,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2018-04-13,2018,398,985.8,2001,Multi-Use Trail - Boulevard,Eglinton Ave West Trl
+,1526356800000,43.637709,-79.458881,Fatal,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2018-05-15,2018,230,6.7,2001,Bike Lane,Colborne Lodge Dr
+,1526443200000,43.653655,-79.373218,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2018-05-16,2018,1175,93.7,2015,Cycle Track,Richmond St E
+,1526443200000,43.666098,-79.334277,Fatal,Cyclist Collisions,Truck Driver,,Minor Arterial,At Intersection,2018-05-16,2018,1568,0.5,2001,Bike Lane,Jones Ave
+,1526961600000,43.658751,-79.453182,Non-Fatal Injury,Cyclist Collisions,Passenger,,Minor Arterial,Non Intersection,2018-05-22,2018,961,113.5,2009,Multi-Use Trail,West Toronto Rail Path Trl
+,1527566400000,43.645056,-79.365421,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2018-05-29,2018,463,3.0,2001,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+,1527652800000,43.683352,-79.311801,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2018-05-30,2018,1179,0.9,2017,Cycle Track,Woodbine Ave
+,1528344000000,43.674731,-79.458789,Non-Fatal Injury,Cyclist Collisions,Driver,Minor,Local,Non Intersection,2018-06-07,2018,1513,109.6,2025,Bike Lane - Contraflow,Silverthorn Ave
+,1528689600000,43.605387,-79.493869,Non-Fatal Injury,Cyclist Collisions,Motorcycle Driver,,Minor Arterial,Non Intersection,2018-06-11,2018,1065,0.2,2004,Bike Lane,Royal York Rd
+,1528776000000,43.667445,-79.399799,Fatal,Cyclist Collisions,Truck Driver,,Major Arterial,At Intersection,2018-06-12,2018,388,0.6,2001,Bike Lane,St George St
+,1529121600000,43.706046,-79.361781,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2018-06-16,2018,232,726.4,2001,Bike Lane,Millwood Rd
+,1530158400000,43.679625,-79.34106,Non-Fatal Injury,Cyclist Collisions,Driver,Major,Major Arterial,At/Near Private Drive,2018-06-28,2018,1144,8.5,2020,Cycle Track,Danforth Ave
+,1530158400000,43.771048,-79.321101,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2018-06-28,2018,1188,1085.0,2020,Cycle Track,Huntingwood Dr
+,1530763200000,43.645442,-79.412372,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2018-07-05,2018,1055,66.2,2006,Sharrows,Strachan Ave
+,1531713600000,43.659369,-79.365978,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2018-07-16,2018,1178,252.4,2020,Cycle Track,Dundas St E
+,1531800000000,43.726866,-79.287242,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2018-07-17,2018,1262,112.5,2021,Bike Lane,Eglinton Ave E
+,1532577600000,43.671363,-79.429553,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2018-07-26,2018,1104,201.3,2013,Sharrows,Shaw St
+,1533182400000,43.661994,-79.425082,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2018-08-02,2018,1413,12.5,2020,Cycle Track,Bloor St W
+,1534046400000,43.688647,-79.454875,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Local,At Intersection,2018-08-12,2018,929,545.1,2008,Bike Lane,Rogers Rd
+,1534651200000,43.652201,-79.401103,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2018-08-19,2018,1125,92.9,2017,Bike Lane - Contraflow,Denison Ave
+,1535169600000,43.703757,-79.523952,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2018-08-25,2018,166,198.0,2001,Multi-Use Trail - Entrance,Humber River Recreational Trl
+,1536206400000,43.730696,-79.459316,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Local,Non Intersection,2018-09-06,2018,1214,1128.9,2020,Sharrows,Faywood Blvd
+,1536552000000,43.820048,-79.262058,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2018-09-10,2018,1062,6.1,2011,Multi-Use Trail,Finch Corridor Trl
+,1536984000000,43.666342,-79.43822,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2018-09-15,2018,468,6.2,2001,Sharrows,Lappin Ave
+,1537156800000,43.781508,-79.494464,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,At Intersection,2018-09-17,2018,290,419.2,1999,Multi-Use Trail,Chimneystack Rd Trail
+,1537156800000,43.647261,-79.379688,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2018-09-17,2018,1222,147.7,2021,Bike Lane,Bay St
+,1537675200000,43.647772,-79.37733,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2018-09-23,2018,930,102.2,2008,Bike Lane,Yonge St
+,1537675200000,43.68141,-79.332347,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2018-09-23,2018,914,0.5,2007,Bike Lane,Greenwood Ave
+,1537675200000,43.65576,-79.598361,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2018-09-23,2018,1410,3.0,2024,Multi-Use Trail,Centennial Park Blvd
+,1537934400000,43.674388,-79.42258,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2018-09-26,2018,1168,0.3,2007,Bike Lane,Christie St
+,1537934400000,43.810984,-79.279712,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2018-09-26,2018,22,177.4,2001,Multi-Use Trail,East Highland Creek Trl / Finch Corridor Trl
+,1538625600000,43.66408,-79.343036,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2018-10-04,2018,1058,8.1,2003,Cycle Track,Dundas St E
+,1538971200000,43.658515,-79.35094,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,At Intersection,2018-10-08,2018,1577,278.2,2001,Multi-Use Trail,Lower Don River Trl
+,1539316800000,43.651065,-79.47626,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2018-10-12,2018,837,1.2,2006,Sharrows - Wayfinding,Runnymede Rd
+,1540353600000,43.71408,-79.445865,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2018-10-24,2018,925,0.6,2008,Bike Lane,Marlee Ave
+,1540872000000,43.81956,-79.324397,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2018-10-30,2018,142,549.3,2001,Multi-Use Trail - Entrance,L'Amoreaux Steeles Recreation Trl
+,1541480400000,43.784629,-79.481014,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2018-11-06,2018,1011,978.6,2011,Sharrows,Supertest Rd
+,1541653200000,43.668891,-79.404735,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2018-11-08,2018,253,8.4,2001,Signed Route (No Pavement Markings),Lowther Ave
+,1542862800000,43.825247,-79.300037,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2018-11-22,2018,1336,7.3,2022,Cycle Track,Steeles Ave E
+,1543467600000,43.816859,-79.304042,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2018-11-29,2018,1566,360.4,2001,Multi-Use Trail - Entrance,Ww S Purcell Sq S Shepton Way
+,1544158800000,43.659239,-79.347896,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2018-12-07,2018,1058,423.6,2003,Cycle Track,Dundas St E
+,1552881600000,43.656611,-79.382869,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,Non Intersection,2019-03-18,2019,1010,93.4,2010,Bike Lane,Bay St
+,1553313600000,43.663443,-79.385959,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At/Near Private Drive,2019-03-23,2019,1005,64.1,2010,Sharrows - Arterial - Connector,Bay St
+,1554868800000,43.644652,-79.416263,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2019-04-10,2019,381,0.7,2001,Sharrows,Shaw St
+,1557115200000,43.65148,-79.409679,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2019-05-06,2019,1346,103.0,2022,Bike Lane - Contraflow,Palmerston Ave
+,1557892800000,43.663405,-79.462817,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At/Near Private Drive,2019-05-15,2019,982,7.2,2009,Bike Lane,Annette St
+,1558670400000,43.655188,-79.358905,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2019-05-24,2019,737,41.6,2005,Bike Lane,Sumach St
+,1558843200000,43.647936,-79.386333,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2019-05-26,2019,1141,0.3,2014,Cycle Track - Contraflow,Simcoe St
+,1558843200000,43.663993,-79.369281,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2019-05-26,2019,1369,104.1,2023,Cycle Track - Contraflow,Ontario St
+,1559361600000,43.654635,-79.460002,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2019-06-01,2019,1170,8.7,2020,Cycle Track,Bloor St W
+,1559361600000,43.664412,-79.458736,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2019-06-01,2019,1167,7.8,2008,Bike Lane,Dupont St
+,1559534400000,43.63238,-79.410854,Non-Fatal Injury,Cyclist Collisions,Driver,Major,Major Arterial,At Intersection,2019-06-03,2019,8,8.8,2001,Multi-Use Trail,Martin Goodman / Waterfront Trl
+,1560571200000,43.642134,-79.4286,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2019-06-15,2019,988,9.3,2010,Bike Lane,Dufferin St
+,1560657600000,43.616923,-79.518802,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2019-06-16,2019,1065,1548.7,2004,Bike Lane,Royal York Rd
+,1560916800000,43.721755,-79.274471,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2019-06-19,2019,343,734.1,2001,Multi-Use Trail - Entrance,Taylor Creek Trl
+,1561435200000,43.678828,-79.474033,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Major Arterial,At Intersection,2019-06-25,2019,426,344.6,2001,Multi-Use Trail,Lavender Creek Trl
+,1561694400000,43.652915,-79.364742,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2019-06-28,2019,1111,8.9,2015,Cycle Track,Adelaide St E
+,1562126400000,43.67525,-79.424037,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2019-07-03,2019,1048,8.8,2001,Bike Lane,Davenport Rd
+,1563595200000,43.669802,-79.388393,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2019-07-20,2019,1216,11.1,2020,Cycle Track,Bloor St W
+,1564113600000,43.621604,-79.523433,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2019-07-26,2019,1065,1753.9,2004,Bike Lane,Royal York Rd
+,1564372800000,43.667624,-79.342769,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2019-07-29,2019,1087,203.8,2005,Bike Lane,Logan Ave
+,1564545600000,43.647738,-79.424083,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,Intersection Related,2019-07-31,2019,798,179.7,2015,Sharrows,Argyle St
+,1564804800000,43.708998,-79.453655,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At/Near Private Drive,2019-08-03,2019,925,761.7,2008,Bike Lane,Marlee Ave
+,1565582400000,43.650012,-79.386249,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2019-08-12,2019,1149,0.2,2020,Cycle Track,University Ave
+,1565668800000,43.674201,-79.28017,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Minor Arterial,At Intersection,2019-08-13,2019,1083,8.6,2012,Signed Route (No Pavement Markings),Queen St E
+,1567224000000,43.734889,-79.580325,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At Intersection,2019-08-31,2019,498,213.7,2001,Multi-Use Trail,West Humber Trl
+,1567396800000,43.788966,-79.307216,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2019-09-02,2019,1169,6.5,2020,Cycle Track,Huntingwood Dr
+,1567483200000,43.644381,-79.400058,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2019-09-03,2019,1376,138.2,2023,Bi-Directional Cycle Track,Wellington St W
+,1567569600000,43.736197,-79.307407,Non-Fatal Injury,Cyclist Collisions,Driver,Minimal,Major Arterial,At/Near Private Drive,2019-09-04,2019,795,671.1,2015,Signed Route (No Pavement Markings),Elvaston Dr
+,1567828800000,43.590289,-79.526683,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Local,Intersection Related,2019-09-07,2019,320,8.6,2001,Sharrows - Wayfinding,Lake Promenade
+,1567915200000,43.644381,-79.400058,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2019-09-08,2019,1376,138.2,2023,Bi-Directional Cycle Track,Wellington St W
+,1568260800000,43.674407,-79.563129,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2019-09-12,2019,398,12.5,2001,Multi-Use Trail - Boulevard,Eglinton Ave West Trl
+,1568433600000,43.662169,-79.37263,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Minor Arterial,At/Near Private Drive,2019-09-14,2019,1358,0.2,2001,Cycle Track,Sherbourne St
+,1568692800000,43.686526,-79.514964,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At/Near Private Drive,2019-09-17,2019,441,175.8,2001,Multi-Use Trail,Humber River Recreational Trl
+,1569470400000,43.724559,-79.324329,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2019-09-26,2019,1262,9.8,2021,Bike Lane,Eglinton Ave E
+,1570248000000,43.676299,-79.400508,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2019-10-05,2019,1471,151.6,2001,Cycle Track,Davenport Rd
+,1570680000000,43.678145,-79.424236,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2019-10-10,2019,1168,1.4,2007,Bike Lane,Christie St
+,1571112000000,43.675856,-79.318065,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2019-10-15,2019,1244,582.7,2021,Sharrows,Woodfield Rd
+,1571976000000,43.788592,-79.409877,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2019-10-25,2019,247,169.9,2001,Multi-Use Trail - Connector,Newtonbrook Park Trl
+,1572580800000,43.669177,-79.335567,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2019-11-01,2019,312,0.9,2001,Bike Lane,Jones Ave
+,1573016400000,43.64363,-79.389949,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At/Near Private Drive,2019-11-06,2019,1143,109.3,2019,Bike Lane,Blue Jays Way
+,1573102800000,43.782591,-79.352336,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At/Near Private Drive,2019-11-07,2019,875,237.9,2006,Sharrows,Shaughnessy Blvd
+,1574312400000,43.811545,-79.269183,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,At Intersection,2019-11-21,2019,438,494.1,2001,Multi-Use Trail,East Highland Creek Trl
+,1574485200000,43.71741,-79.524028,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2019-11-23,2019,879,432.4,2006,Multi-Use Trail - Existing Connector,Pelmo Park Trl
+,1574658000000,43.638842,-79.386562,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Intersection Related,2019-11-25,2019,896,8.0,2015,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+,1576213200000,43.645594,-79.518939,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2019-12-13,2019,1374,8.5,2023,Cycle Track,Bloor St W
+,1576299600000,43.753421,-79.357456,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2019-12-14,2019,733,1.4,2013,Signed Route (No Pavement Markings),Scarsdale Rd
+540779.0,1584244800000,43.718154,-79.240329,Non-Fatal Injury,Turning Movement,Cyclist,Major,Major Arterial,At Intersection,2020-03-15,2020,1540,0.3,2018,Sharrows,Brimley Rd S
+623949.0,1585454400000,43.623797,-79.477939,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,Non Intersection,2020-03-29,2020,187,27.0,2001,Multi-Use Trail,Humber Bay Park East Trl
+657926.0,1585972800000,43.726561,-79.569522,Non-Fatal Injury,Cyclist Collisions,Driver,,Local,At Intersection,2020-04-04,2020,1299,138.9,2022,Sharrows,Elmhurst Dr
+778481.0,1587700800000,43.775935,-79.18922,Non-Fatal Injury,Turning Movement,Cyclist,Major,Major Arterial,At/Near Private Drive,2020-04-24,2020,446,362.9,2001,Multi-Use Trail,Highland Creek Trl
+825994.0,1588392000000,43.641387,-79.375934,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At/Near Private Drive,2020-05-02,2020,896,1.4,2015,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+1017235.0,1591070400000,43.663226,-79.419696,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2020-06-02,2020,1173,7.0,2016,Cycle Track,Bloor St W
+1055551.0,1591588800000,43.751074,-79.456256,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At/Near Private Drive,2020-06-08,2020,1171,379.8,2020,Cycle Track,Wilmington Ave
+1064302.0,1591675200000,43.659812,-79.435321,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2020-06-09,2020,1261,5.4,2020,Cycle Track,Bloor St W
+1070817.0,1591761600000,43.717429,-79.43764,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2020-06-10,2020,648,8.7,2007,Signed Route (No Pavement Markings),Lawrence Ave W
+1086962.0,1592020800000,43.654452,-79.369418,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2020-06-13,2020,469,1.4,2001,Cycle Track,Sherbourne St
+1153227.0,1592884800000,43.724314,-79.405566,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2020-06-23,2020,579,1.4,2006,Signed Route (No Pavement Markings),Duplex Ave
+1184792.0,1593230400000,43.68389,-79.511417,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2020-06-27,2020,397,16.5,2001,Multi-Use Trail - Boulevard,Eglinton Ave West Trl
+1311242.0,1594785600000,43.70666,-79.398326,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2020-07-15,2020,1525,8.6,2024,Cycle Track,Eglinton Ave E
+1357752.0,1595304000000,43.644133,-79.45827,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2020-07-21,2020,458,2.4,2001,Park Road,Spring Rd
+1419288.0,1596081600000,43.657874,-79.400012,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2020-07-30,2020,390,8.2,2001,Cycle Track,College St
+1494344.0,1597032000000,43.689456,-79.439487,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2020-08-10,2020,929,264.5,2008,Bike Lane,Rogers Rd
+1551312.0,1597723200000,43.792048,-79.42683,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Collector,At Intersection,2020-08-18,2020,1061,1119.4,2011,Multi-Use Trail,Finch Corridor Trl
+1584883.0,1598155200000,43.716452,-79.261302,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2020-08-23,2020,931,832.6,2001,Multi-Use Trail,Taylor Creek Trl
+1600299.0,1598328000000,43.618308,-79.499255,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2020-08-25,2020,1065,0.3,2004,Bike Lane,Royal York Rd
+1603307.0,1598328000000,43.671263,-79.373225,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Local,At Intersection,2020-08-25,2020,1046,93.1,2001,Cycle Track,Bloor St E
+1636966.0,1598760000000,43.714793,-79.238925,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,Non Intersection,2020-08-30,2020,775,51.1,2012,Sharrows - Wayfinding,Barkdene Hills
+1650875.0,1598932800000,43.660174,-79.433826,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2020-09-01,2020,1261,2.4,2020,Cycle Track,Bloor St W
+1670339.0,1599192000000,43.755072,-79.527622,Fatal,Cyclist Collisions,,,Major Arterial,Non Intersection,2020-09-04,2020,1069,418.3,2011,Multi-Use Trail,Finch Corridor Trl
+1717092.0,1599710400000,43.670973,-79.383121,Non-Fatal Injury,SMV Other,Motorcycle Driver,Major,Major Arterial,Intersection Related,2020-09-10,2020,1181,8.7,2020,Cycle Track,Bloor St E
+1815972.0,1600574400000,43.651957,-79.402225,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,At Intersection,2020-09-20,2020,1125,1.3,2017,Bike Lane - Contraflow,Denison Ave
+1931088.0,1602388800000,43.673857,-79.307887,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2020-10-11,2020,998,0.8,2017,Bike Lane,Woodbine Ave
+1934074.0,1602388800000,43.697543,-79.256755,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2020-10-11,2020,1203,2.8,2021,Multi-Use Trail,Kingston Rd
+2045410.0,1603857600000,43.659812,-79.435321,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2020-10-28,2020,1261,5.4,2020,Cycle Track,Bloor St W
+2072729.0,1604203200000,43.65898,-79.439731,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2020-11-01,2020,1261,0.3,2020,Cycle Track,Bloor St W
+2112681.0,1604725200000,43.730227,-79.226428,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2020-11-07,2020,784,34.9,2012,Signed Route (No Pavement Markings),Faircroft Blvd
+2145844.0,1605157200000,43.653449,-79.340747,Non-Fatal Injury,Other,Moped Driver,Major,Major Arterial,At Intersection,2020-11-12,2020,1036,40.8,2002,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+2202286.0,1605848400000,43.616103,-79.498325,Fatal,Cyclist Collisions,Cyclist,Fatal,Minor Arterial,At Intersection,2020-11-20,2020,1065,0.7,2004,Bike Lane,Royal York Rd
+2263377.0,1606712400000,43.777594,-79.417827,Non-Fatal Injury,Cyclist Collisions,Cyclist,Minimal,Local,At Intersection,2020-11-30,2020,1060,421.5,2011,Multi-Use Trail,Finch Corridor Trl
+2279200.0,1606885200000,43.654608,-79.433322,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,Intersection Related,2020-12-02,2020,883,114.5,2014,Sharrows,Lindsey Ave
+2324390.0,1607490000000,43.782408,-79.234088,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2020-12-09,2020,1250,686.1,2021,Multi-Use Trail - Boulevard,Ellesmere Rd
+1000123041.0,1611118800000,43.700083,-79.318996,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2021-01-20,2021,1179,11.5,2017,Cycle Track,Woodbine Ave
+1000474155.0,1615698000000,43.652239,-79.405978,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2021-03-14,2021,1346,206.5,2022,Bike Lane - Contraflow,Palmerston Ave
+1000565882.0,1616817600000,43.780646,-79.323901,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Intersection Related,2021-03-27,2021,1188,8.1,2020,Cycle Track,Huntingwood Dr
+1000605999.0,1617336000000,43.705226,-79.492557,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2021-04-02,2021,1453,1294.8,2024,Sharrows,Wright Ave
+1000657323.0,1618027200000,43.666285,-79.316562,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2021-04-10,2021,1058,276.6,2003,Cycle Track,Dundas St E
+1000693871.0,1618459200000,43.652239,-79.405978,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2021-04-15,2021,1346,206.5,2022,Bike Lane - Contraflow,Palmerston Ave
+1000909606.0,1621224000000,43.749819,-79.408077,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2021-05-17,2021,206,726.0,2001,Multi-Use Trail - Connector,York Mills Park Trl
+1000977879.0,1622001600000,43.79373,-79.296428,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At/Near Private Drive,2021-05-26,2021,1169,5.9,2020,Cycle Track,Huntingwood Dr
+1000983324.0,1622088000000,43.681243,-79.404117,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,Non Intersection,2021-05-27,2021,386,9.4,2001,Bike Lane,Russell Hill Rd
+1001039843.0,1622779200000,43.68389,-79.511417,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2021-06-04,2021,397,16.5,2001,Multi-Use Trail - Boulevard,Eglinton Ave West Trl
+1001311707.0,1626148800000,43.660609,-79.374698,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Intersection Related,2021-07-13,2021,502,9.3,2001,Cycle Track,Gerrard St E
+1001358291.0,1626667200000,43.771399,-79.413409,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2021-07-19,2021,1151,815.3,2020,Cycle Track,Willowdale Ave
+1001545631.0,1629000000000,43.673556,-79.287952,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2021-08-15,2021,1456,104.8,2024,Signed Route (No Pavement Markings),Beech Ave
+1001570554.0,1629259200000,43.668646,-79.394099,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,Non Intersection,2021-08-18,2021,1487,0.8,2020,Cycle Track,Queen's Park Cres
+1001616611.0,1629864000000,43.647055,-79.393703,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2021-08-25,2021,1112,7.6,2014,Cycle Track,Adelaide St W
+1001663013.0,1630382400000,43.679221,-79.344951,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2021-08-31,2021,1144,31.0,2020,Cycle Track,Danforth Ave
+1001676258.0,1630555200000,43.659159,-79.328403,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2021-09-02,2021,1036,18.1,2002,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+1001735558.0,1631246400000,43.659201,-79.381183,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2021-09-10,2021,40,8.9,2001,Cycle Track,Gerrard St E
+1002105025.0,1635739200000,43.782305,-79.309589,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At/Near Private Drive,2021-11-01,2021,1169,367.5,2020,Cycle Track,Huntingwood Dr
+1002310021.0,1638248400000,43.693789,-79.338458,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2021-11-30,2021,1086,202.4,2005,Bike Lane,Cosburn Ave
+1002401336.0,1639371600000,43.754019,-79.600024,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Intersection Related,2021-12-13,2021,1067,985.1,2004,Multi-Use Trail - Boulevard,Kipling Ave Bicycle Trl
+2000370303.0,1645851600000,43.645625,-79.562526,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Overpass or Bridge,2022-02-26,2022,944,839.2,2009,Bike Lane,Renforth Dr
+2000584749.0,1648526400000,43.716788,-79.52705,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2022-03-29,2022,879,598.8,2006,Multi-Use Trail - Existing Connector,Pelmo Park Trl
+2000697983.0,1649908800000,43.688998,-79.460521,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2022-04-14,2022,929,615.0,2008,Bike Lane,Rogers Rd
+2000722938.0,1650254400000,43.823619,-79.307025,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2022-04-18,2022,1336,10.2,2022,Cycle Track,Steeles Ave E
+2000746819.0,1650600000000,43.648761,-79.396351,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,Intersection Related,2022-04-22,2022,1177,100.5,2014,Cycle Track,Richmond St W
+2000768413.0,1650859200000,43.677825,-79.350108,Non-Fatal Injury,Pedestrian Collisions,Moped Driver,Minimal,Major Arterial,Non Intersection,2022-04-25,2022,1144,9.4,2020,Cycle Track,Danforth Ave
+2000833786.0,1651636800000,43.759757,-79.490039,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2022-05-04,2022,860,655.8,2015,Bike Lane - Buffered,Finch Ave W
+2000899254.0,1652414400000,43.70048,-79.449024,Fatal,SMV Other,Moped Driver,Fatal,Local,Intersection Related,2022-05-13,2022,900,8.6,2007,Bike Lane,Roselawn Ave
+2000984362.0,1653451200000,43.655512,-79.411853,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2022-05-25,2022,390,11.4,2001,Cycle Track,College St
+2000988089.0,1653537600000,43.800986,-79.406207,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2022-05-26,2022,247,1532.9,2001,Multi-Use Trail - Connector,Newtonbrook Park Trl
+2001020904.0,1653883200000,43.645484,-79.364284,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2022-05-30,2022,463,3.5,2001,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+2001085402.0,1654660800000,43.649314,-79.42274,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Intersection Related,2022-06-08,2022,1123,317.2,2015,Bike Lane - Contraflow,Argyle St
+2001126945.0,1655179200000,43.662306,-79.423663,Non-Fatal Injury,Pedestrian Collisions,Cyclist,Minimal,Major Arterial,Non Intersection,2022-06-14,2022,1413,12.4,2020,Cycle Track,Bloor St W
+2001145268.0,1655352000000,43.707385,-79.343669,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2022-06-16,2022,1015,6.4,2018,Cycle Track,Thorncliffe Park Dr
+2001212143.0,1656216000000,43.648482,-79.396251,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2022-06-26,2022,1177,70.9,2014,Cycle Track,Richmond St W
+2001217698.0,1656302400000,43.645774,-79.410747,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2022-06-27,2022,1130,106.7,2014,Bike Lane - Contraflow,Richmond St W
+2001257548.0,1656734400000,43.645659,-79.400592,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,At Intersection,2022-07-02,2022,1112,9.0,2014,Cycle Track,Adelaide St W
+2001292860.0,1657166400000,43.767241,-79.492,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,At Intersection,2022-07-07,2022,1307,2.4,2022,Multi-Use Trail,Keele St
+2001344891.0,1657771200000,43.61344,-79.536372,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2022-07-14,2022,671,1036.1,2007,Signed Route (No Pavement Markings),Thirtieth St
+2001354914.0,1657857600000,43.700888,-79.425563,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2022-07-15,2022,598,169.6,2005,Signed Route (No Pavement Markings),Old Forest Hill Rd
+2001553400.0,1660276800000,43.722975,-79.330417,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2022-08-12,2022,1262,10.3,2021,Bike Lane,Eglinton Ave E
+2001624588.0,1661140800000,43.807902,-79.170619,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Minor Arterial,At/Near Private Drive,2022-08-22,2022,511,54.7,2002,Bike Lane,Sheppard Ave E
+2001682289.0,1661832000000,43.671797,-79.514888,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At/Near Private Drive,2022-08-30,2022,340,8.9,2001,Multi-Use Trail - Entrance,Humber River Recreational Trl
+2001712442.0,1662177600000,43.728224,-79.477031,Fatal,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2022-09-03,2022,1504,439.8,2018,Bi-Directional Cycle Track,Stanley Greene Blvd
+2001755398.0,1662696000000,43.751399,-79.457629,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2022-09-09,2022,1171,446.7,2020,Cycle Track,Wilmington Ave
+2001790386.0,1663128000000,43.649707,-79.374957,Non-Fatal Injury,Cyclist Collisions,Motorcycle Driver,Major,Major Arterial,Non Intersection,2022-09-14,2022,1111,156.1,2015,Cycle Track,Adelaide St E
+2001797133.0,1663214400000,43.657664,-79.401332,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,Non Intersection,2022-09-15,2022,390,7.3,2001,Cycle Track,College St
+2001909311.0,1664596800000,43.64379,-79.429195,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,At Intersection,2022-10-01,2022,988,0.3,2010,Bike Lane,Dufferin St
+2001915767.0,1664683200000,43.618312,-79.511256,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2022-10-02,2022,1065,923.0,2004,Bike Lane,Royal York Rd
+2001952231.0,1665115200000,43.689906,-79.435741,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Non Intersection,2022-10-07,2022,924,0.4,2008,Bike Lane,Vaughan Rd
+2002070997.0,1666584000000,43.661982,-79.425624,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2022-10-24,2022,1413,1.2,2020,Cycle Track,Bloor St W
+2002100036.0,1666929600000,43.66059,-79.431628,Non-Fatal Injury,Cyclist Collisions,Driver,Major,Major Arterial,At Intersection,2022-10-28,2022,1414,9.5,2022,Bi-Directional Cycle Track,Bloor St W
+2002133919.0,1667361600000,43.744746,-79.399562,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2022-11-02,2022,206,482.2,2001,Multi-Use Trail - Connector,York Mills Park Trl
+2002188340.0,1667970000000,43.654647,-79.421451,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2022-11-09,2022,1009,1.8,2010,Sharrows - Arterial,College St
+2002216061.0,1668315600000,43.642966,-79.442165,Non-Fatal Injury,Cyclist Collisions,Driver,,Collector,At Intersection,2022-11-13,2022,885,1.9,2014,Sharrows,Sorauren Ave
+2002271976.0,1669006800000,43.803805,-79.137714,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2022-11-21,2022,902,673.7,2007,Bike Lane,Kingston Rd
+2002286735.0,1669179600000,43.68801,-79.394099,Fatal,Cyclist Collisions,Cyclist,Fatal,Major Arterial,At Intersection,2022-11-23,2022,1229,4.4,2021,Cycle Track,Yonge St
+2002373908.0,1669870800000,43.643412,-79.391261,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,At Intersection,2022-12-01,2022,1143,1.6,2019,Bike Lane,Blue Jays Way
+2002473250.0,1671339600000,43.645507,-79.369792,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At Intersection,2022-12-18,2022,1270,197.7,2001,Multi-Use Trail - Boulevard,Martin Goodman Trl
+3000237620.0,1675141200000,43.672064,-79.377925,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2023-01-31,2023,1181,8.5,2020,Cycle Track,Bloor St E
+3000702981.0,1680148800000,43.614958,-79.488635,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2023-03-30,2023,1489,1.7,2015,Sharrows - Wayfinding,Superior Ave
+3000772392.0,1680926400000,43.649623,-79.432254,Non-Fatal Injury,Other,Driver,,Major Arterial,Non Intersection,2023-04-08,2023,1364,188.6,2023,Sharrows,Gladstone Ave
+3001181189.0,1685073600000,43.775332,-79.521732,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Shoreline,Intersection Related,2023-05-26,2023,1249,396.7,2022,Multi-Use Trail,Murray Ross Pkwy
+3001205970.0,1685246400000,43.699637,-79.525035,Fatal,Cyclist Collisions,Driver,,Major Arterial,At Intersection,2023-05-28,2023,441,192.2,2001,Multi-Use Trail,Humber River Recreational Trl
+3001211034.0,1685332800000,43.672305,-79.377116,Non-Fatal Injury,Other,Driver,,Major Arterial,Intersection Related,2023-05-29,2023,1181,0.1,2020,Cycle Track,Bloor St E
+3001224496.0,1685419200000,43.691229,-79.288364,Non-Fatal Injury,,Driver,,Major Arterial,Intersection Related,2023-05-30,2023,1296,0.2,2022,Cycle Track,Danforth Ave
+3001255637.0,1685678400000,43.723582,-79.405277,Non-Fatal Injury,Cyclist Collisions,Driver,,,Intersection Related,2023-06-02,2023,579,3.3,2006,Signed Route (No Pavement Markings),Duplex Ave
+3001266525.0,1685764800000,43.663932,-79.34383,Non-Fatal Injury,Cyclist Collisions,Driver,,,Intersection Related,2023-06-03,2023,1058,0.4,2003,Cycle Track,Dundas St E
+3001303438.0,1686110400000,43.688377,-79.404026,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,,Intersection Related,2023-06-07,2023,495,129.2,2005,Sharrows - Wayfinding,Dunvegan Rd
+3001320528.0,1686283200000,43.657401,-79.381328,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2023-06-09,2023,40,197.0,2001,Cycle Track,Gerrard St E
+3001421711.0,1687233600000,43.685595,-79.31274,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2023-06-20,2023,1179,0.2,2017,Cycle Track,Woodbine Ave
+3001492927.0,1687320000000,43.672633,-79.287204,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2023-06-21,2023,1456,29.2,2024,Signed Route (No Pavement Markings),Beech Ave
+3001497037.0,1687924800000,43.659205,-79.381557,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Non Intersection,2023-06-28,2023,40,0.0,2001,Cycle Track,Gerrard St E
+3001543521.0,1688443200000,43.646742,-79.395534,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2023-07-04,2023,1112,0.4,2014,Cycle Track,Adelaide St W
+3001556354.0,1688529600000,43.713393,-79.536151,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial ,Intersection Related,2023-07-05,2023,35,174.1,2001,Multi-Use Trail,Humber River Recreational Trl
+3001604371.0,1688961600000,43.734786,-79.533443,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Non Intersection,2023-07-10,2023,35,497.6,2001,Multi-Use Trail,Humber River Recreational Trl
+3001622602.0,1689134400000,43.680724,-79.391055,Non-Fatal Injury,Other,Cyclist,Major,Major Arterial,Non Intersection,2023-07-12,2023,1229,0.1,2021,Cycle Track,Yonge St
+3001681349.0,1689739200000,43.690676,-79.461223,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Intersection Related,2023-07-19,2023,522,521.8,2004,Multi-Use Trail - Entrance,Beltline Trl
+3001736827.0,1690344000000,43.709563,-79.496211,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Local,Intersection Related,2023-07-26,2023,1451,1182.6,2024,Bike Lane,Pine St
+3001762588.0,1690603200000,43.658988,-79.328265,Non-Fatal Injury,Rear End,Cyclist,Major,Minor Arterial,Non Intersection,2023-07-29,2023,1036,12.1,2002,Multi-Use Trail - Boulevard,Martin Goodman / Waterfront Trl
+3001857549.0,1691553600000,43.667041,-79.399646,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2023-08-09,2023,388,0.4,2001,Bike Lane,St George St
+3001871981.0,1691726400000,43.650172,-79.4397,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Minor Arterial,Intersection Related,2023-08-11,2023,743,2.5,2014,Bike Lane - Buffered,Lansdowne Ave
+3001971666.0,1692849600000,43.642405,-79.427814,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Non Intersection,2023-08-24,2023,1465,57.6,2024,Bike Lane,Gladstone Ave
+3001982879.0,1692936000000,43.615023,-79.497913,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Non Intersection,2023-08-25,2023,1065,2.1,2004,Bike Lane,Royal York Rd
+3001986496.0,1692936000000,43.644286,-79.384776,Non-Fatal Injury,Sideswipe,Driver,,Collector,Non Intersection,2023-08-25,2023,617,3.0,2008,Cycle Track,Lower Simcoe St
+3001989785.0,1692936000000,43.661303,-79.357723,Non-Fatal Injury,Cyclist Collisions,Motorcycle Driver,,Major Arterial,Non Intersection,2023-08-25,2023,1178,0.6,2020,Cycle Track,Dundas St E
+3002072686.0,1693886400000,43.779277,-79.365497,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,At/Near Private Drive,2023-09-05,2023,329,353.8,2001,Multi-Use Trail,East Don River Trl
+3002109887.0,1694232000000,43.760798,-79.302425,Non-Fatal Injury,Cyclist Collisions,Cyclist,Major,Major Arterial,Intersection Related,2023-09-09,2023,1188,2702.0,2020,Cycle Track,Huntingwood Dr
+3002174448.0,1694923200000,43.640418,-79.388896,Non-Fatal Injury,Pedestrian Collisions,Cyclist,,Minor Arterial,Intersection Related,2023-09-17,2023,729,139.5,2013,Multi-Use Trail - Boulevard,Waterfront Trl
+3002185414.0,1695009600000,43.664855,-79.341571,Non-Fatal Injury,Cyclist Collisions,Driver,,Minor Arterial,Intersection Related,2023-09-18,2023,1058,0.3,2003,Cycle Track,Dundas St E
+3002302313.0,1696305600000,43.671698,-79.385188,Non-Fatal Injury,Cyclist Collisions,Truck Driver,,Major Arterial,Intersection Related,2023-10-03,2023,1218,117.8,2020,Cycle Track,Bloor St E
+3002862083.0,1700283600000,43.694258,-79.558612,Non-Fatal Injury,Cyclist Collisions,Driver,,Major Arterial,Intersection Related,2023-11-18,2023,414,1039.9,2001,Multi-Use Trail - Existing Connector,Humber Creek Trl
+3002931169.0,1703221200000,43.649455,-79.371433,Non-Fatal Injury,Cyclist Collisions,Driver,,,Non Intersection,2023-12-22,2023,1350,145.1,2022,Bi-Directional Cycle Track,The Esplanade
